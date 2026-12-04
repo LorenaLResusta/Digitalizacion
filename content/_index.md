@@ -32,3 +32,14 @@ El alumnado analizará cuándo, cómo y por qué incorporar tecnologías digital
 | **Total** | **30 h** | |
 
 Además, el [Proyecto Moda Urbana LARA]({{% relref "/proyecto-lara" %}}) reúne los retos prácticos que acompañan a las unidades, y la [Guía didáctica]({{% relref "/guia-didactica" %}}) recoge metodología, evaluación y recursos.
+
+## Otros módulos
+
+Este módulo forma parte del [Portal de apuntes de FP](https://lorenalresusta.github.io/FP/), donde están todas las asignaturas organizadas por ciclo y una [relación de conceptos](https://lorenalresusta.github.io/FP/conceptos.html) que se trabajan en varias de ellas.
+
+| Ciclo | Módulos |
+|---|---|
+| [ASIR](https://lorenalresusta.github.io/FP/asir.html) | [Gestión de bases de datos](https://lorenalresusta.github.io/GBD/) (1.º) · [Seguridad y alta disponibilidad](https://lorenalresusta.github.io/Seguridad-y-Alta-Disponibilidad/) (2.º) · Digitalización |
+| [DAM](https://lorenalresusta.github.io/FP/dam.html) y [DAW](https://lorenalresusta.github.io/FP/daw.html) | [Bases de datos](https://lorenalresusta.github.io/BBDD/) (1.º) · Digitalización |
+| [Cursos de especialización](https://lorenalresusta.github.io/FP/especializacion.html) | [Despliegue de plataformas de ejecución de contenedores](https://lorenalresusta.github.io/Despliegue-Contenedores/) · [Mantenimiento del sistema de contenedores desplegado](https://lorenalresusta.github.io/Mantenimiento-Contenedores/) · [Administración de bases de datos y almacenamiento en la nube](https://lorenalresusta.github.io/BBDD-Nube/) |
+| [Máster de Profesorado](https://lorenalresusta.github.io/FP/master.html) | [Aprendizaje y enseñanza de la informática](https://lorenalresusta.github.io/AEI/) |
