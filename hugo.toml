@@ -5,13 +5,16 @@ title = "Digitalización aplicada a los sectores productivos"
 theme = "hugo-theme-relearn"
 
 [params]
-  themeVariant = ["auto", "relearn-light", "relearn-dark"]
+  themeVariant = [
+    { identifier = "auto", name = "Automático", auto = ["fp-light", "fp-dark"] },
+    { identifier = "fp-light", name = "Claro" },
+    { identifier = "fp-dark", name = "Oscuro" },
+  ]
   collapsibleMenu = true
   alwaysopen = false
   showVisitedLinks = true
   disableLandingPageButton = true
   disableGeneratorVersion = true
-  editURL = "https://github.com/LorenaLResusta/Digitalizacion/edit/main/content/${FilePath}"
   author.name = "Lorena López Resusta"
 
 [markup.goldmark.renderer]
@@ -20,51 +23,3 @@ theme = "hugo-theme-relearn"
 [markup.tableOfContents]
   startLevel = 2
   endLevel = 3
-
-[[menus.shortcuts]]
-  name = "Portal FP · todos los módulos"
-  pre = "<i class='fa-fw fas fa-house'></i> "
-  url = "https://lorenalresusta.github.io/FP/"
-  weight = 1
-
-[[menus.shortcuts]]
-  name = "Gestión de bases de datos (1.º ASIR)"
-  pre = "<i class='fa-fw fas fa-database'></i> "
-  url = "https://lorenalresusta.github.io/GBD/"
-  weight = 2
-
-[[menus.shortcuts]]
-  name = "Seguridad y alta disponibilidad (2.º ASIR)"
-  pre = "<i class='fa-fw fas fa-shield-halved'></i> "
-  url = "https://lorenalresusta.github.io/Seguridad-y-Alta-Disponibilidad/"
-  weight = 3
-
-[[menus.shortcuts]]
-  name = "Bases de datos (1.º DAM y DAW)"
-  pre = "<i class='fa-fw fas fa-database'></i> "
-  url = "https://lorenalresusta.github.io/BBDD/"
-  weight = 4
-
-[[menus.shortcuts]]
-  name = "Despliegue de contenedores (especialización)"
-  pre = "<i class='fa-fw fas fa-cubes'></i> "
-  url = "https://lorenalresusta.github.io/Despliegue-Contenedores/"
-  weight = 5
-
-[[menus.shortcuts]]
-  name = "Mantenimiento de contenedores (especialización)"
-  pre = "<i class='fa-fw fas fa-screwdriver-wrench'></i> "
-  url = "https://lorenalresusta.github.io/Mantenimiento-Contenedores/"
-  weight = 6
-
-[[menus.shortcuts]]
-  name = "Bases de datos en la nube (especialización)"
-  pre = "<i class='fa-fw fas fa-cloud'></i> "
-  url = "https://lorenalresusta.github.io/BBDD-Nube/"
-  weight = 7
-
-[[menus.shortcuts]]
-  name = "Aprendizaje y enseñanza de la informática (Máster)"
-  pre = "<i class='fa-fw fas fa-graduation-cap'></i> "
-  url = "https://lorenalresusta.github.io/AEI/"
-  weight = 8

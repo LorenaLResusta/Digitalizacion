@@ -1,0 +1,6 @@
+{{- partial "fp/ruta.html" . -}}
+{{ .Content }}
+{{- partial "fp/conecta.html" . -}}
+{{- if not (.Param "disableNextPrev") -}}
+{{- partial "fp/pn.html" (dict "page" . "prev" (partial "_relearn/pagePrev.gotmpl" .) "next" (partial "_relearn/pageNext.gotmpl" .)) -}}
+{{- end -}}
