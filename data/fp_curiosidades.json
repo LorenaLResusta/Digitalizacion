@@ -1,0 +1,116 @@
+{
+ "paginas": {
+  "ud01/01-1-digitalizacion-y-transformacion/index.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "«Industria 4.0» nació en una feria",
+    "texto": "El término se presentó en la feria de Hannover de 2011 como parte de una estrategia del Gobierno alemán para digitalizar sus fábricas.",
+    "fuente": "Wikipedia · Industria 4.0",
+    "url": "https://es.wikipedia.org/wiki/Industria_4.0"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Kodak inventó la cámara digital",
+    "texto": "Un ingeniero de Kodak, Steven Sasson, construyó la primera cámara digital en 1975. La empresa no apostó por ella para no perjudicar su negocio de carretes y en 2012 se declaró en quiebra.",
+    "fuente": "Wikipedia · Kodak",
+    "url": "https://es.wikipedia.org/wiki/Kodak"
+   }
+  ],
+  "ud02/01-1-tecnologias-habilitadoras-digitales/index.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "El primer objeto conectado fue una máquina de refrescos",
+    "texto": "En 1982 estudiantes de la Universidad Carnegie Mellon conectaron su máquina de Coca-Cola a la red ARPANET para saber desde su despacho si quedaban latas frías. Se considera el primer dispositivo del Internet de las cosas.",
+    "fuente": "IBM · The story of the first IoT device",
+    "url": "https://www.ibm.com/think/topics/iot-first-device"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Apolo 13 y el primer gemelo digital",
+    "texto": "Cuando el Apolo 13 sufrió una explosión en 1970, la NASA usó en tierra simuladores sincronizados con los datos de la nave para ensayar cómo traer a los astronautas de vuelta. Se considera un precursor del gemelo digital.",
+    "fuente": "Siemens · Apollo 13: the first digital twin",
+    "url": "https://blogs.sw.siemens.com/simcenter/apollo-13-the-first-digital-twin/"
+   }
+  ],
+  "ud03/01-1-computacion-en-la-nube/index.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "¿Quién dijo «cloud computing»?",
+    "texto": "Según MIT Technology Review, la expresión aparece ya en un documento interno de Compaq de 1996. El nombre viene del dibujo de una nube con que se representaba Internet en los esquemas de red.",
+    "fuente": "MIT Technology Review · Who coined cloud computing?",
+    "url": "https://www.technologyreview.com/2011/10/31/257406/who-coined-cloud-computing/"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Netflix se muda a la nube",
+    "texto": "Tras una corrupción de su base de datos en 2008 que paró los envíos de DVD tres días, Netflix decidió migrar a AWS. Terminó en enero de 2016, siete años después.",
+    "fuente": "Netflix · Completing the Netflix cloud migration",
+    "url": "https://about.netflix.com/en/news/completing-the-netflix-cloud-migration"
+   }
+  ],
+  "ud04/01-1-inteligencia-artificial-ia/index.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La IA tiene fecha de nacimiento",
+    "texto": "El término «inteligencia artificial» aparece en la propuesta de John McCarthy y otros para un taller de verano en Dartmouth College en 1956, considerado el nacimiento del campo.",
+    "fuente": "Wikipedia · Conferencia de Dartmouth",
+    "url": "https://es.wikipedia.org/wiki/Conferencia_de_Dartmouth"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Un Nobel para una IA",
+    "texto": "AlphaFold, de Google DeepMind, predice la forma 3D de las proteínas. En 2024 sus creadores Demis Hassabis y John Jumper compartieron el Premio Nobel de Química con David Baker.",
+    "fuente": "NobelPrize.org · Chemistry 2024",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2024/summary/"
+   }
+  ],
+  "ud05/01-1-introduccion-al-big-data/index.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "Hadoop es un elefante de peluche",
+    "texto": "Doug Cutting llamó Hadoop a su sistema de procesamiento distribuido por el elefante de peluche amarillo de su hijo. Por eso el logo es un elefante.",
+    "fuente": "Wikipedia · Apache Hadoop",
+    "url": "https://es.wikipedia.org/wiki/Apache_Hadoop"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Cuando los macrodatos se equivocan",
+    "texto": "Google Flu Trends estimaba la gripe a partir de las búsquedas. En la temporada 2012-2013 sobrestimó el pico casi al doble que los datos oficiales y se cerró en 2015. Más datos no siempre es mejor análisis.",
+    "fuente": "Wikipedia · Google Flu Trends",
+    "url": "https://en.wikipedia.org/wiki/Google_Flu_Trends"
+   }
+  ],
+  "ud06/01-1-seguridad-y-privacidad-de-la/index.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "El primer ransomware llegó en disquete",
+    "texto": "En 1989 se repartieron por correo unos 20 000 disquetes con un supuesto programa sobre el sida. Tras unos reinicios cifraba nombres de archivos y pedía pagar 189 dólares: fue el primer ransomware conocido.",
+    "fuente": "Wikipedia · AIDS (Trojan horse)",
+    "url": "https://en.wikipedia.org/wiki/AIDS_(Trojan_horse)"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Maersk y el servidor de Ghana",
+    "texto": "En 2017 el malware NotPetya paralizó a la naviera Maersk, que tuvo que reinstalar unos 45 000 PC y 4000 servidores. Se salvó gracias a un controlador de dominio en Ghana que estaba desconectado por un apagón.",
+    "fuente": "Wired · The untold story of NotPetya",
+    "url": "https://www.wired.com/story/notpetya-cyberattack-ukraine-russia-code-crashed-the-world/"
+   }
+  ],
+  "ud07/01-1-introduccion/index.md": [
+   {
+    "tipo": "sabias",
+    "titulo": "La ley de Conway",
+    "texto": "En 1967 Melvin Conway observó que las organizaciones diseñan sistemas que copian su propia estructura de comunicación. Por eso transformar digitalmente una empresa suele exigir cambiar también cómo se organiza.",
+    "fuente": "Wikipedia · Ley de Conway",
+    "url": "https://es.wikipedia.org/wiki/Ley_de_Conway"
+   },
+   {
+    "tipo": "caso",
+    "titulo": "Estonia, un país digital",
+    "texto": "Desde 2001 Estonia conecta las bases de datos de su administración con X-Road, una capa segura de intercambio de datos. Casi todos sus trámites públicos se pueden hacer por Internet.",
+    "fuente": "Wikipedia · X-Road",
+    "url": "https://en.wikipedia.org/wiki/X-Road"
+   }
+  ]
+ }
+}

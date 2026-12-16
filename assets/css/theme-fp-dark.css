@@ -1,22 +1,22 @@
 :root {
-  /* fp-dark: blanco y negro */
-  --PRIMARY-color: rgba( 240, 240, 240, 1 ); /* brand primary color */
-  --PRIMARY-HOVER-color: rgba( 255, 255, 255, 1 ); /* brand primary hover color */
-  --SECONDARY-color: rgba( 240, 240, 240, 1 ); /* brand secondary color */
-  --SECONDARY-HOVER-color: rgba( 255, 255, 255, 1 ); /* brand secondary hover color */
-  --ACCENT-color: rgba( 240, 240, 240, 1 ); /* brand accent color, used for search highlights */
-  --ACCENT-HOVER-color: rgba( 255, 255, 255, 1 ); /* brand accent hover color */
+  /* fp-dark: tema común de FP con color (Digitalización: ámbar) */
+  --PRIMARY-color: rgba( 251, 191, 36, 1 ); /* brand primary color */
+  --PRIMARY-HOVER-color: rgba( 252, 211, 77, 1 ); /* brand primary hover color */
+  --SECONDARY-color: rgba( 251, 191, 36, 1 ); /* brand secondary color */
+  --SECONDARY-HOVER-color: rgba( 252, 211, 77, 1 ); /* brand secondary hover color */
+  --ACCENT-color: rgba( 251, 191, 36, 1 ); /* brand accent color, used for search highlights */
+  --ACCENT-HOVER-color: rgba( 252, 211, 77, 1 ); /* brand accent hover color */
   --MENU-HEADER-color: rgba( 12, 12, 12, 1 ); /* color of menu header */
   --MENU-SEARCH-color: rgba( 235, 235, 235, 1 ); /* text and icon color of search box */
   --MENU-SEARCH-BG-color: rgba( 22, 22, 22, 1 ); /* background color of search box */
   --MENU-SEARCH-BORDER-color: rgba( 70, 70, 70, 1 ); /* border color of search box */
   --MENU-HOME-LINK-color: rgba( 200, 200, 200, 1 ); /* home button color if configured */
   --MENU-HOME-LINK-HOVER-color: rgba( 255, 255, 255, 1 ); /* hovered home button color if configured */
-  --MENU-SECTIONS-BG-color: rgba( 12, 12, 12, 1 ); /* background of the menu; this is NOT just a color value but can be a complete CSS background definition including gradients, etc. */
-  --MENU-SECTIONS-ACTIVE-BG-color: rgba( 30, 30, 30, 1 ); /* background color of the active menu section */
+  --MENU-SECTIONS-BG-color: rgba( 20, 18, 14, 1 ); /* background of the menu; this is NOT just a color value but can be a complete CSS background definition including gradients, etc. */
+  --MENU-SECTIONS-ACTIVE-BG-color: rgba( 52, 40, 16, 1 ); /* background color of the active menu section */
   --MENU-SECTIONS-LINK-color: rgba( 205, 205, 205, 1 ); /* link color of menu topics */
-  --MENU-SECTIONS-LINK-HOVER-color: rgba( 255, 255, 255, 1 ); /* hovered link color of menu topics */
-  --MENU-SECTION-ACTIVE-CATEGORY-color: rgba( 255, 255, 255, 1 ); /* text color of the displayed menu topic */
+  --MENU-SECTIONS-LINK-HOVER-color: rgba( 251, 191, 36, 1 ); /* hovered link color of menu topics */
+  --MENU-SECTION-ACTIVE-CATEGORY-color: rgba( 251, 191, 36, 1 ); /* text color of the displayed menu topic */
   --MENU-SECTION-SEPARATOR-color: rgba( 50, 50, 50, 1 ); /* separator color between menus */
   --MAIN-BG-color: rgba( 15, 15, 15, 1 ); /* background color of content */
   --MAIN-TEXT-color: rgba( 232, 232, 232, 1 ); /* text color of content and titles */
