@@ -93,3 +93,30 @@ Caso real: un ataque de phishing obtuvo la contraseña de un directivo, pero el 
 - Las políticas de revocación y recuperación deben estar definidas y probadas.
 
 ---
+
+{{< animacion titulo="Por qué la autenticación multifactor protege aunque roben la contraseña" alto="240" >}}
+nodos:
+  - {id: atk, x: 70, y: 70, t: "Atacante", sub: "tiene tu contraseña", forma: pc, w: 120, h: 64, c: 6}
+  - {id: web, x: 320, y: 100, t: "Tu correo", sub: "inicio de sesión", w: 150, h: 64, c: 5}
+  - {id: tu, x: 570, y: 50, t: "Tú", sub: "con tu móvil", forma: pc, w: 100, h: 62, c: 1}
+  - {id: mov, x: 570, y: 170, t: "Código del móvil", sub: "cambia cada 30 s", w: 140, h: 48, c: 3}
+  - {id: res, x: 320, y: 195, t: "", forma: etiqueta, w: 250, h: 28, c: 2}
+pasos:
+  - texto: "Con **solo contraseña**, quien la consiga (por un phishing, una filtración…) entra desde cualquier parte del mundo."
+    mostrar: [atk, web, res]
+    cambiar: {res: "1 factor: la contraseña"}
+    viaje: [{de: atk, a: web, t: "contraseña", c: 6}]
+  - texto: "Con **MFA**, la contraseña es solo el primer factor. El sistema pide un segundo, de otro tipo: algo que **tienes** (el móvil)."
+    mostrar: [tu, mov]
+    cambiar: {res: "2 factores: contraseña + móvil"}
+    resaltar: [mov]
+  - texto: "El atacante conoce la contraseña, pero el código llega **a tu móvil**, no al suyo."
+    resaltar: [atk, web]
+    viaje: [{de: atk, a: web, t: "contraseña", c: 6, dur: 800}, {de: web, a: tu, t: "pide código", c: 5, tras: 850, dur: 900}]
+  - texto: "Sin el segundo factor, el acceso se **deniega**. Y tú, que sí tienes el móvil, entras sin problema."
+    cambiar: {res: "Acceso denegado al atacante"}
+    resaltar: [res]
+    viaje: [{de: tu, a: web, t: "código 482 913", c: 2}]
+  - texto: "Los tres tipos de factor: algo que **sabes** (contraseña, PIN), algo que **tienes** (móvil, llave física) y algo que **eres** (huella, cara). Mejor combinar tipos distintos."
+    resaltar: [mov]
+{{< /animacion >}}

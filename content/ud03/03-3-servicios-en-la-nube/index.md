@@ -167,6 +167,42 @@ Estrategia recomendada: muchas organizaciones adoptan una **combinación**: infr
 
 **Resumen:** La **comparativa** de **IaaS**, **PaaS**, **SaaS** y **FaaS** resalta equilibrio entre control y coste, con estrategias híbridas como en **Netflix** y **Spotify** optimizando agilidad para casos variados.
 
+{{< animacion titulo="IaaS, PaaS y SaaS: quién gestiona cada capa" alto="270" >}}
+nodos:
+  - {id: h1, x: 130, y: 25, t: "IaaS", forma: texto, w: 100, h: 20}
+  - {id: h2, x: 320, y: 25, t: "PaaS", forma: texto, w: 100, h: 20}
+  - {id: h3, x: 510, y: 25, t: "SaaS", forma: texto, w: 100, h: 20}
+  - {id: a1, x: 130, y: 60, t: "Aplicación", w: 150, h: 32, c: 1}
+  - {id: a2, x: 320, y: 60, t: "Aplicación", w: 150, h: 32, c: 1}
+  - {id: a3, x: 510, y: 60, t: "Aplicación", w: 150, h: 32, c: 2}
+  - {id: b1, x: 130, y: 98, t: "Datos", w: 150, h: 32, c: 1}
+  - {id: b2, x: 320, y: 98, t: "Datos", w: 150, h: 32, c: 1}
+  - {id: b3, x: 510, y: 98, t: "Datos", w: 150, h: 32, c: 2}
+  - {id: c1, x: 130, y: 136, t: "Entorno de ejecución", w: 150, h: 32, c: 1}
+  - {id: c2, x: 320, y: 136, t: "Entorno de ejecución", w: 150, h: 32, c: 2}
+  - {id: c3, x: 510, y: 136, t: "Entorno de ejecución", w: 150, h: 32, c: 2}
+  - {id: d1, x: 130, y: 174, t: "Sistema operativo", w: 150, h: 32, c: 1}
+  - {id: d2, x: 320, y: 174, t: "Sistema operativo", w: 150, h: 32, c: 2}
+  - {id: d3, x: 510, y: 174, t: "Sistema operativo", w: 150, h: 32, c: 2}
+  - {id: e1, x: 130, y: 212, t: "Servidores y red", w: 150, h: 32, c: 2}
+  - {id: e2, x: 320, y: 212, t: "Servidores y red", w: 150, h: 32, c: 2}
+  - {id: e3, x: 510, y: 212, t: "Servidores y red", w: 150, h: 32, c: 2}
+  - {id: lg, x: 320, y: 254, t: "", forma: texto, w: 560, h: 20}
+pasos:
+  - texto: "Una aplicación en la nube se apoya en cinco capas. La pregunta es **cuántas gestionas tú** y cuántas el proveedor. Las capas en verde las gestiona el proveedor; las otras, tú."
+    mostrar: [h1, h2, h3, a1, a2, a3, b1, b2, b3, c1, c2, c3, d1, d2, d3, e1, e2, e3, lg]
+    cambiar: {lg: "Verde: lo gestiona el proveedor · Otro color: lo gestionas tú"}
+  - texto: "**IaaS** (como un servidor virtual de AWS EC2): el proveedor te da servidores y red. **Todo lo demás es tuyo**: sistema operativo, parches, aplicación."
+    resaltar: [e1, d1, c1, b1, a1]
+    cambiar: {lg: "Máximo control, máxima responsabilidad"}
+  - texto: "**PaaS** (como Heroku o Azure App Service): el proveedor también gestiona el sistema y el entorno. **Tú solo subes tu código y tus datos.**"
+    resaltar: [e2, d2, c2, b2, a2]
+    cambiar: {lg: "Te centras en programar"}
+  - texto: "**SaaS** (como Microsoft 365 o Gmail): el proveedor gestiona **todo**, incluso la aplicación. Tú solo la usas (y cuidas tus datos y tus contraseñas)."
+    resaltar: [a3, b3, c3, d3, e3]
+    cambiar: {lg: "Cero gestión técnica, menos personalización"}
+{{< /animacion >}}
+
 ## Checklist rápida selección servicio
 
 - ¿Necesito acceso root / kernel? → IaaS.

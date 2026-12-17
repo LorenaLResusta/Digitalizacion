@@ -66,6 +66,38 @@ Finalmente, la elección del modelo depende de datos y restricciones: con pocos 
 | K‑means | Simple y rápido | Clustering/segmentación |
 | Naive Bayes | Muy rápido, bueno en texto | Clasificación de texto |
 
+{{< animacion titulo="Entrenar y usar un modelo de IA" alto="240" >}}
+nodos:
+  - {id: dat, x: 80, y: 90, t: "Datos etiquetados", sub: "10 000 correos: spam / no spam", forma: cilindro, w: 140, h: 86, c: 4}
+  - {id: alg, x: 280, y: 90, t: "Algoritmo de aprendizaje", sub: "ajusta sus parámetros", w: 170, h: 64, c: 5}
+  - {id: mod, x: 480, y: 90, t: "Modelo", sub: "ya entrenado", w: 120, h: 64, c: 2}
+  - {id: nue, x: 280, y: 195, t: "Correo nuevo", sub: "sin etiqueta", w: 140, h: 40, c: 1}
+  - {id: res, x: 510, y: 195, t: "«Spam, 97 %»", forma: etiqueta, w: 130, h: 28, c: 6}
+flechas:
+  - {id: f1, de: dat, a: alg}
+  - {id: f2, de: alg, a: mod}
+  - {id: f3, de: nue, a: mod}
+  - {id: f4, de: mod, a: res}
+pasos:
+  - texto: "Para que una IA aprenda a detectar spam, le damos miles de ejemplos **con la respuesta correcta**: son los datos de entrenamiento."
+    mostrar: [dat]
+    resaltar: [dat]
+  - texto: "El algoritmo mira los ejemplos una y otra vez y va **ajustando sus parámetros** hasta equivocarse lo menos posible. Eso es **entrenar**."
+    mostrar: [alg, f1]
+    resaltar: [alg]
+    viaje: [{de: dat, a: alg, t: "ejemplos", c: 4}, {de: dat, a: alg, t: "ejemplos", c: 4, tras: 500}]
+  - texto: "El resultado es un **modelo**: lo aprendido, empaquetado. Ya no necesita los datos originales para funcionar."
+    mostrar: [mod, f2]
+    resaltar: [mod]
+    viaje: [{de: alg, a: mod, t: "parámetros", c: 5}]
+  - texto: "**Inferencia**: llega un correo nuevo que el modelo nunca ha visto y predice su categoría."
+    mostrar: [nue, f3, res, f4]
+    resaltar: [res]
+    viaje: [{de: nue, a: mod, t: "correo", c: 1}, {de: mod, a: res, t: "predicción", c: 6, tras: 1100}]
+  - texto: "Si los datos de entrenamiento estaban sesgados o eran pocos, **el modelo heredará esos fallos**. Por eso importan los datos."
+    resaltar: [dat]
+{{< /animacion >}}
+
 ## 2.2 Aprendizaje profundo (deep learning) — redes neuronales y ejemplos prácticos
 
 El **aprendizaje profundo (DL)** emplea redes neuronales con muchas capas para aprender representaciones jerárquicas directamente desde datos crudos, como imágenes, audio o texto. Arquitecturas comunes incluyen **CNNs** para visión, **RNN/LSTM** para secuencias, y **Transformers** para procesamiento de lenguaje natural. El diseño arquitectónico, la elección del optimizador (SGD, Adam) y técnicas de regularización (dropout, weight decay) son determinantes para la convergencia y la generalización.
