@@ -66,7 +66,7 @@ pasos:
 Todo comienza con la captura de la realidad. En esta primera fase, conocida como ingesta, la organización despliega sus redes para identificar y absorber información de todas las fuentes relevantes, creando un flujo constante de "materia prima" digital.
 
 - **Fuentes internas corporativas:** Son los datos que la propia empresa genera en su operación diaria, provenientes de sistemas transaccionales como ERPs (planificación de recursos), CRMs (gestión de clientes) o los registros técnicos (logs) de sus servidores.
-- **Fuentes externas y ecosistema IoT:** Gracias a la hiperconectividad, los sensores conectados actúan como los sentidos de la organización, capturando datos del mundo físico —como temperatura, ubicación GPS o vibraciones de maquinaria— y digitalizándolos en tiempo real.
+- **Fuentes externas y ecosistema {{< g "iot" "IoT" >}}:** Gracias a la hiperconectividad, los sensores conectados actúan como los sentidos de la organización, capturando datos del mundo físico —como temperatura, ubicación GPS o vibraciones de maquinaria— y digitalizándolos en tiempo real.
 - **Variedad de formatos:** La ingesta no discrimina; acepta datos estructurados en tablas, pero también debe manejar el caos de los datos no estructurados (vídeos, textos libres) y semiestructurados, integrándolos en un flujo común.
 
 > **Ejemplo:** Tesla no solo fabrica coches, sino que recopila millones de kilómetros de datos de conducción real de su flota para entrenar continuamente sus sistemas de asistencia y conducción autónoma.
@@ -83,7 +83,7 @@ Una vez capturados, nos enfrentamos a la realidad de que los datos en bruto (*ra
 
 ## 2.3. Fase 3: almacenamiento y gestión
 
-Con los datos limpios, el desafío se traslada a su conservación eficiente. El volumen masivo del Big Data ha dejado obsoletos los servidores locales tradicionales, impulsando la adopción de arquitecturas escalables y flexibles, mayoritariamente en la nube.
+Con los datos limpios, el desafío se traslada a su conservación eficiente. El volumen masivo del {{< g "bigdata" "Big Data" >}} ha dejado obsoletos los servidores locales tradicionales, impulsando la adopción de arquitecturas escalables y flexibles, mayoritariamente en la nube.
 
 - **Data Lake (lago de datos):** Funciona como un vasto reservorio donde se vierten los datos en su estado natural o crudo. Es una opción económica y flexible, ideal para que los científicos de datos exploren sin las restricciones de una estructura rígida previa.
 - **Data Warehouse (almacén de datos):** Representa la biblioteca ordenada de la empresa. Aquí se guardan los datos que ya han sido estructurados, procesados y refinados, listos para ser consumidos rápidamente en informes ejecutivos y consultas de negocio.
@@ -91,9 +91,9 @@ Con los datos limpios, el desafío se traslada a su conservación eficiente. El 
 
 ## 2.4. Fase 4: análisis y modelado
 
-Llegamos al corazón del proceso, el momento en que la "materia prima" almacenada se transforma en conocimiento mediante la aplicación de inteligencia matemática y algoritmos avanzados.
+Llegamos al corazón del proceso, el momento en que la "materia prima" almacenada se transforma en conocimiento mediante la aplicación de inteligencia matemática y {{< g "algoritmo" "algoritmos" >}} avanzados.
 
-- **Entrenamiento de modelos de IA:** Se alimentan algoritmos de aprendizaje automático (*Machine Learning*) con grandes volúmenes de datos históricos, "enseñando" a la máquina a reconocer comportamientos y reglas complejas.
+- **Entrenamiento de modelos de IA:** Se alimentan algoritmos de {{< g "ml" "aprendizaje automático" >}} (*Machine Learning*) con grandes volúmenes de datos históricos, "enseñando" a la máquina a reconocer comportamientos y reglas complejas.
 - **Descubrimiento de patrones ocultos:** Mediante técnicas de minería de datos, se sacan a la luz tendencias, correlaciones y causalidades que permanecían invisibles a la intuición humana o al análisis tradicional.
 - **Iteración y mejora continua:** El modelado no es un evento único; los modelos deben ser reentrenados y ajustados periódicamente con nuevos datos para mantener su precisión y adaptarse a la realidad cambiante.
 
@@ -108,7 +108,7 @@ Para que el análisis tenga impacto, debe salir del laboratorio y llegar a los t
 
 Finalmente, el ciclo se cierra con la responsabilidad corporativa. Gestionar el dato implica también protegerlo, cumplir la ley y saber cuándo despedirse de él para mantener la eficiencia y la legalidad.
 
-- **Privacidad y ética (Compliance):** Garantizar el cumplimiento estricto de normativas como el RGPD es innegociable, incluyendo procesos de anonimización y la gestión transparente del consentimiento de los usuarios.
+- **Privacidad y ética (Compliance):** Garantizar el cumplimiento estricto de normativas como el {{< g "rgpd" "RGPD" >}} es innegociable, incluyendo procesos de anonimización y la gestión transparente del consentimiento de los usuarios.
 - **Ciberseguridad y protección:** Implementar barreras robustas y protocolos de acceso para blindar la información estratégica frente a accesos no autorizados, fugas o ciberataques, que podrían ser devastadores.
 - **Archivado o destrucción segura:** Cuando el dato pierde su utilidad inmediata pero debe conservarse por ley, se mueve a un almacenamiento "frío" y barato. Si ya no es necesario, se procede a su borrado seguro para reducir costes y riesgos legales.
 

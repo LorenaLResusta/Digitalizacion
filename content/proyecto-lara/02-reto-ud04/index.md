@@ -3,6 +3,8 @@ title = "Reto UD04"
 weight = 2
 +++
 
+{{< repasa "ud04/01-1-inteligencia-artificial-ia" "ud04/02-2-como-aprende-una-ia" "ud04/03-3-la-ia-y-los-datos" "ud04/04-4-relacion-de-la-ia-con-los-sectores" "ud04/05-5-contribucion-de-la-ia-a-las" >}}
+
 ---
 
 ## Guía

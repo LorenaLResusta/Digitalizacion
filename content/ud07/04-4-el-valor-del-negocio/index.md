@@ -3,7 +3,7 @@ title = "4. El valor del negocio"
 weight = 4
 +++
 
-Un proyecto solo tiene sentido si entrega **valor**. En transformación digital, “valor” suele combinar:
+Un proyecto solo tiene sentido si entrega **valor**. En {{< g "td" "transformación digital" >}}, “valor” suele combinar:
 
 - **Valor para el cliente/usuario** (mejor servicio, menos fricción, más confianza).
 - **Valor para la organización** (menos costes, más ingresos, menos riesgos, más calidad).

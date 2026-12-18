@@ -31,7 +31,7 @@ Elementos característicos:
 - Enfoque en operaciones físicas: Se centran en los sistemas que interactúan directamente con los procesos físicos del mundo real. PLC/PAC, DCS, SIS (sistemas instrumentados de seguridad), lazos de control e instrumentación (sensores y actuadores).
 - Tiempo real: Respuesta inmediata, para controlar y supervisar eventos y condiciones cambiantes.
 - Automatización industrial: SCADA, HMI y servidores de históricos (data historians).
-- Seguridad industrial: Protección de personas y activos, gestión de riesgos y cumplimiento normativo. Actualmente la ciberseguridad irrumpe con fuerza debido al IoT.
+- Seguridad industrial: Protección de personas y activos, gestión de riesgos y cumplimiento normativo. Actualmente la {{< g "ciberseguridad" "ciberseguridad" >}} irrumpe con fuerza debido al {{< g "iot" "IoT" >}}.
 
 ## 3.3 Diferencias entre IT y OT
 
@@ -69,4 +69,4 @@ La integración IT/OT alinea datos y control operativo con sistemas corporativos
 
 ## Ejemplo de integración IT/OT
 
-La conexión de sensores industriales (OT) con sistemas de análisis de datos (IT) permite monitorizar el estado de la maquinaria y anticipar posibles fallos, facilitando el mantenimiento predictivo.
+La conexión de sensores industriales (OT) con sistemas de {{< g "analytics" "análisis de datos" >}} (IT) permite monitorizar el estado de la maquinaria y anticipar posibles fallos, facilitando el mantenimiento predictivo.

@@ -14,7 +14,7 @@ _Factores del panorama actual de amenazas._
 
 Conceptos clave: **ransomware**, **ingeniería social**, **IA en ataques**, **coste del cibercrimen**.
 
-Caso real: múltiples hospitales europeos reportaron en 2020-2022 interrupciones por ransomware, acelerando inversiones en ciberseguridad sanitaria.
+Caso real: múltiples hospitales europeos reportaron en 2020-2022 interrupciones por ransomware, acelerando inversiones en {{< g "ciberseguridad" "ciberseguridad" >}} sanitaria.
 
 ## 4.2. Objetivos de los atacantes
 
@@ -52,7 +52,7 @@ sequenceDiagram
   S->>A: Bloqueo si MFA resistente
 ```
 
-_Flujo típico de phishing y mitigación con MFA resistente._
+_Flujo típico de phishing y mitigación con {{< g "mfa" "MFA" >}} resistente._
 
 El phishing consiste en suplantar identidad para engañar al usuario y obtener información confidencial.
 

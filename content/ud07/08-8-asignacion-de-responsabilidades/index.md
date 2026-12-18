@@ -3,7 +3,7 @@ title = "8. Asignación de responsabilidades"
 weight = 8
 +++
 
-Una causa frecuente de problemas es que nadie sabe exactamente quién decide, quién ejecuta o quién valida. En transformación digital hay muchos actores: dirección, TI, negocio, soporte, legal, seguridad, usuarios…
+Una causa frecuente de problemas es que nadie sabe exactamente quién decide, quién ejecuta o quién valida. En {{< g "td" "transformación digital" >}} hay muchos actores: dirección, TI, negocio, soporte, legal, seguridad, usuarios…
 
 Asignar responsabilidades reduce:
 

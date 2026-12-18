@@ -9,7 +9,7 @@ La Infraestructura como Servicio (IaaS) ofrece una capa base donde se trasladan 
 
 [IaaS 1 (enlace)](https://gtsperu.com/servicios/infraestructura-como-servicio-iaas/)
 
-Al elegir IaaS conviene evaluar no sólo el coste por hora de las instancias, sino también el coste total de propiedad asociado a operaciones: personal DevOps, gestión de parches, monitorización y cumplimiento. En este segundo párrafo abordamos cómo calcular esa ecuación práctica. Un ejercicio útil es comparar escenarios: mantener la carga on‑premises vs migrar a IaaS vs re‑arquitecturar para PaaS. Para cargas estables y predecibles, la opción de instancias reservadas o acuerdos a largo plazo suele mejorar la eficiencia económica; para picos, la capacidad de escalar on‑demand evita gastar en hardware ocioso. Además, la latencia y la cercanía a otros servicios (p. ej. bases de datos gestionadas) son factores operativos que influyen en la selección de región y tipo de instancia.
+Al elegir IaaS conviene evaluar no sólo el coste por hora de las instancias, sino también el coste total de propiedad asociado a operaciones: personal DevOps, gestión de parches, monitorización y cumplimiento. En este segundo párrafo abordamos cómo calcular esa ecuación práctica. Un ejercicio útil es comparar escenarios: mantener la carga on‑premises vs migrar a IaaS vs re‑arquitecturar para PaaS. Para cargas estables y predecibles, la opción de instancias reservadas o acuerdos a largo plazo suele mejorar la eficiencia económica; para picos, la capacidad de escalar on‑demand evita gastar en hardware ocioso. Además, la {{< g "latencia" "latencia" >}} y la cercanía a otros servicios (p. ej. bases de datos gestionadas) son factores operativos que influyen en la selección de región y tipo de instancia.
 
 [IaaS 2 (enlace)](https://www.tecnoera.cl/contenido/blog/que-es-iaas)
 
@@ -25,7 +25,7 @@ Ventajas: **control**, **personalización**, posibilidad de ejecutar cargas **le
 
 - **Ejemplo:** **Capital One** usa **AWS EC2** para migrar mainframes legacy a la nube, manteniendo control sobre OS sin hardware propio.
 - **Caso real:** **Airbnb** emplea **Google Compute Engine** para servidores virtuales en reservas globales, escalando con demanda estacional.
-- **Enlace:** [IaaS en AWS - Caso Netflix](https://aws.amazon.com/solutions/case-studies/netflix/) – Estudio detallado con métricas de escalabilidad y ROI.
+- **Enlace:** [IaaS en AWS - Caso Netflix](https://aws.amazon.com/solutions/case-studies/netflix/) – Estudio detallado con métricas de {{< g "escalabilidad" "escalabilidad" >}} y {{< g "roi" "ROI" >}}.
 - **Tabla comparativa rápida:**
 
 | Aspecto       | Ventaja                  | Desafío                  |
@@ -46,7 +46,7 @@ Elegir PaaS implica sopesar beneficios y riesgos. En este segundo párrafo abord
 
 [PaaS 2 (enlace)](https://www.grupocsi.com/blog/plataforma-como-servicio-paas-que-es-y-sus-beneficios)
 
-Operativamente, PaaS requiere integración con pipelines de entrega, monitorización y políticas de seguridad que cubran desde el código hasta la configuración de servicios gestionados. En este tercer párrafo describimos buenas prácticas: usar IaC para definir servicios, instrumentar métricas de rendimiento y error, y aplicar controles de acceso y cifrado a datos gestionados. También conviene diseñar planes de contingencia para migrar cargas críticas si la plataforma cambia o surgen requisitos no compatibles. La imagen siguiente ilustra ejemplos y casos de uso de PaaS.
+Operativamente, PaaS requiere integración con pipelines de entrega, monitorización y políticas de seguridad que cubran desde el código hasta la configuración de servicios gestionados. En este tercer párrafo describimos buenas prácticas: usar IaC para definir servicios, instrumentar métricas de rendimiento y error, y aplicar controles de acceso y {{< g "cifrado" "cifrado" >}} a datos gestionados. También conviene diseñar planes de contingencia para migrar cargas críticas si la plataforma cambia o surgen requisitos no compatibles. La imagen siguiente ilustra ejemplos y casos de uso de PaaS.
 
 [PaaS 3 (enlace)](https://www.channelpartner.es/cloud/paas-la-revolucion-en-el-desarrollo-de-aplicaciones/)
 
@@ -116,14 +116,14 @@ Operativamente, FaaS precisa integración con sistemas de CI/CD, tests automáti
 
 [FaaS 3 (enlace)](https://blog.infranetworking.com/faas-funcion-como-servicio-que-es-y-para-que-sirve/)
 
-Caso real: Equipos de producto utilizan **Lambda** para procesar cargas asíncronas (transformación de imágenes, ingestión de logs, webhooks) logrando **costes** muy bajos para cargas intermitentes y alta **escalabilidad** sin gestión de servidores, como **Coca-Cola**, que procesa datos IoT en tiempo real.
+Caso real: Equipos de producto utilizan **Lambda** para procesar cargas asíncronas (transformación de imágenes, ingestión de logs, webhooks) logrando **costes** muy bajos para cargas intermitentes y alta **escalabilidad** sin gestión de servidores, como **Coca-Cola**, que procesa datos {{< g "iot" "IoT" >}} en tiempo real.
 
 Ventajas: **coste eficiente** para cargas **event-driven**, simplicidad operativa. Limitaciones: tiempo de ejecución limitado, desafíos de **cold start**, complejidad en tracing y observabilidad en arquitecturas distribuidas.
 
 **Ejemplos y casos reales:**
 
 - **Ejemplo:** **Pinterest** usa **Google Cloud Functions** para personalización de feeds, escalando eventos sin servidores dedicados.
-- **Caso real:** **iRobot** emplea **Azure Functions** para análisis de datos de aspiradoras Roomba, reduciendo latencia en 50%.
+- **Caso real:** **iRobot** emplea **Azure Functions** para {{< g "analytics" "análisis de datos" >}} de aspiradoras Roomba, reduciendo latencia en 50%.
 - **Enlace:** [FaaS en AWS - Caso Coca-Cola](https://aws.amazon.com/solutions/case-studies/coca-cola/) – Demo con métricas de eficiencia.
 - **Tabla comparativa rápida:**
 

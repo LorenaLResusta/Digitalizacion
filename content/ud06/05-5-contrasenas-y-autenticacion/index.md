@@ -37,8 +37,8 @@ graph LR
 
 _Buenas prácticas que elevan la higiene de credenciales y reducen ataques._
 
-- Habilita **MFA** siempre que sea posible; prioriza métodos **resistentes al phishing** (por ejemplo, **FIDO2/WebAuthn** con llaves de seguridad).
-- Usa un **gestor de contraseñas** con sincronización segura, **cifrado** de bóveda y opción de **auditoría** (detección de contraseñas débiles/repetidas).
+- Habilita **MFA** siempre que sea posible; prioriza métodos **resistentes al {{< g "phishing" "phishing" >}}** (por ejemplo, **FIDO2/WebAuthn** con llaves de seguridad).
+- Usa un **gestor de contraseñas** con sincronización segura, **{{< g "cifrado" "cifrado" >}}** de bóveda y opción de **auditoría** (detección de contraseñas débiles/repetidas).
 - Define políticas basadas en **riesgo**: no fuerces cambios periódicos innecesarios; sí exige cambio tras **sospecha de compromiso**.
 - Bloquea **contraseñas comunes** y filtradas (listas de denegación); impón **mínimos de longitud** y evita requisitos que induzcan patrones predecibles.
 - Implementa **protecciones anti-fuerza bruta**: límites de intento, **CAPTCHA** adaptativo y **listas de bloqueo** por IP anómala.

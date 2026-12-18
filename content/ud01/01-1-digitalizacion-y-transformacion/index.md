@@ -59,7 +59,7 @@ Los aspectos clave en el proceso de transformación digital son:
 *Ejemplo*: implementación de sistemas de gestión empresarial (ERP) para integrar y optimizar procesos como finanzas, recursos humanos y logística.
 
 - **Datos y analítica**: uso intensivo de datos para la toma de decisiones informadas, análisis predictivo y comprensión profunda de los patrones y tendencias.
-*Ejemplo*: aplicación del análisis de datos para prever demandas del mercado, personalizar ofertas y mejorar la eficiencia operativa.
+*Ejemplo*: aplicación del {{< g "analytics" "análisis de datos" >}} para prever demandas del mercado, personalizar ofertas y mejorar la eficiencia operativa.
 
 - **Experiencia del cliente**: enfoque en mejorar la interacción y la experiencia del cliente a través de canales digitales, personalización y servicios adaptados a sus necesidades.
 *Ejemplo*: desarrollo de plataformas de comercio electrónico, chatbots y programas de fidelización del cliente.
@@ -68,8 +68,8 @@ Los aspectos clave en el proceso de transformación digital son:
 *Ejemplo*: implementación de herramientas de colaboración en línea, como Slack, Trello o Microsoft Teams, para mejorar la comunicación interna.
 
 - **Innovación**: introducción continua de nuevas tecnologías y modelos de negocio para mantenerse competitivo en un entorno digital en constante evolución.
-*Ejemplo*: adopción de tecnologías emergentes como inteligencia artificial,
-internet de las cosas (IoT) y blockchain para nuevas oportunidades de negocio.
+*Ejemplo*: adopción de tecnologías emergentes como {{< g "ia" "inteligencia artificial" >}},
+internet de las cosas ({{< g "iot" "IoT" >}}) y {{< g "blockchain" "blockchain" >}} para nuevas oportunidades de negocio.
 
 - **Cambio cultural**: promoción de una cultura organizacional que fomente la adaptabilidad, la experimentación y la aceptación del cambio como parte integral de las operaciones diarias.
 *Ejemplo*: implementación de programas de capacitación y sensibilización para involucrar a los empleados en la transformación digital.

@@ -3,6 +3,8 @@ title = "Retos UD01, UD02 y UD03"
 weight = 1
 +++
 
+{{< repasa "ud01/01-1-digitalizacion-y-transformacion" "ud01/02-2-implantacion-de-la-tecnologia-en-la" "ud02/01-1-tecnologias-habilitadoras-digitales" "ud02/02-2-las-thd-en-el-desarrollo-de-productos" "ud03/02-2-modelos-de-nube" "ud03/07-7-eleccion-del-modelo-de-computacion" "ud03/08-8-uso-de-nube-y-la-rentabilidad-de-la" >}}
+
 ---
 
 ## Guía

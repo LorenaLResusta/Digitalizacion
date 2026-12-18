@@ -3,7 +3,7 @@ title = "3. Las THD y la economía sostenible"
 weight = 3
 +++
 
-La sostenibilidad requiere medir, reducir y compensar impactos ambientales y sociales a lo largo de cadenas de valor globales. Las THD proporcionan medición granular, transparencia y optimización. Sensórica y plataformas IoT cuantifican consumos de energía, agua y materias primas. La analítica y la IA identifican ineficiencias, recomiendan ajustes operativos y evalúan escenarios de reducción de emisiones. Blockchain y pasaportes digitales de producto mejoran la trazabilidad de materiales críticos y certificaciones. La nube facilita reportes ESG auditables y colaborativos, mientras RA/RV acelera formación segura y eficiente. La fabricación aditiva minimiza desperdicios y permite reparabilidad. Los gemelos digitales simulan impactos de cambios de diseño antes de producirlos a escala. Integradas, estas capacidades habilitan economía circular, simbiosis industrial y cadenas de suministro resilientes y bajas en carbono. Además, marcos de ciberseguridad y privacidad aseguran confianza en el intercambio de datos entre socios, condición clave para escalar la sostenibilidad.
+La sostenibilidad requiere medir, reducir y compensar impactos ambientales y sociales a lo largo de cadenas de valor globales. Las {{< g "thd" "THD" >}} proporcionan medición granular, transparencia y optimización. Sensórica y plataformas {{< g "iot" "IoT" >}} cuantifican consumos de energía, agua y materias primas. La analítica y la IA identifican ineficiencias, recomiendan ajustes operativos y evalúan escenarios de reducción de emisiones. Blockchain y pasaportes digitales de producto mejoran la trazabilidad de materiales críticos y certificaciones. La nube facilita reportes ESG auditables y colaborativos, mientras RA/RV acelera formación segura y eficiente. La fabricación aditiva minimiza desperdicios y permite reparabilidad. Los gemelos digitales simulan impactos de cambios de diseño antes de producirlos a escala. Integradas, estas capacidades habilitan economía circular, simbiosis industrial y cadenas de suministro resilientes y bajas en carbono. Además, marcos de {{< g "ciberseguridad" "ciberseguridad" >}} y privacidad aseguran confianza en el intercambio de datos entre socios, condición clave para escalar la sostenibilidad.
 
 ## 3.1 Tipo de economía
 
@@ -16,7 +16,7 @@ Históricamente ha predominado la economía lineal (extraer–producir–usar–
 
 ## 3.2 Modelos de negocio sostenible
 
-Los modelos sostenibles priorizan valor a largo plazo, menor huella ambiental y beneficios sociales. Destacan _Product-as-a-Service (PaaS)_, donde el fabricante mantiene propiedad y responsabilidad del rendimiento; mantenimiento predictivo as-a-service, que alinea incentivos con fiabilidad; plataformas de reutilización y reacondicionamiento; y cadenas de suministro con certificación de origen e impacto.
+Los modelos sostenibles priorizan valor a largo plazo, menor huella ambiental y beneficios sociales. Destacan _Product-as-a-Service ({{< g "iaas" "PaaS" >}})_, donde el fabricante mantiene propiedad y responsabilidad del rendimiento; mantenimiento predictivo as-a-service, que alinea incentivos con fiabilidad; plataformas de reutilización y reacondicionamiento; y cadenas de suministro con certificación de origen e impacto.
 
 Las THD hacen viables estos modelos: 
 - Sensores y conectividad permiten facturar por uso y asegurar SLA.
@@ -61,7 +61,7 @@ Las THD lo habilitan extremo a extremo:
 - los gemelos digitales comparan desempeño real vs. esperado para optimizar diseño y operación.
 - Blockchain registra eventos de mantenimiento y uso, aportando evidencias auditables y transferencia de responsabilidad cuando proceda.
 - La ciberseguridad protege activos conectados y datos de uso.
-- 5G y edge reducen latencia en entornos críticos.
+- {{< g "5g" "5G" >}} y edge reducen {{< g "latencia" "latencia" >}} en entornos críticos.
 - La impresión 3D acelera repuestos bajo demanda, mejorando tiempos de servicio.
  
 Integrado con ERP/CRM, el PaaS cierra el ciclo de vida con KPIs de negocio y sostenibilidad (disponibilidad, coste por hora de servicio, CO₂e por unidad de uso), fomentando diseño para mantenimiento y circularidad.
@@ -75,7 +75,7 @@ La producción Just-In-Time (JIT) reduce inventarios y tiempos de ciclo, pero ex
 - la robótica colaborativa acelera cambios de referencia. 
 - Los gemelos digitales simulan secuencias para minimizar cuellos de botella y/o holguras.
 - Blockchain registra entregas y certificaciones, reduciendo disputas. 
-- La ciberseguridad OT segmenta redes y protege PLCs. 
+- La ciberseguridad {{< g "itot" "OT" >}} segmenta redes y protege {{< g "plc" "PLCs" >}}. 
  
 Con esta base, el JIT se vuelve resiliente, capaz de reaccionar a perturbaciones con replanificación dinámica y buffers virtuales.
 

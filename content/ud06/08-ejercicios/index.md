@@ -3,6 +3,8 @@ title = "Ejercicios"
 weight = 8
 +++
 
+{{< repasa "ud06/01-1-seguridad-y-privacidad-de-la" "ud06/02-2-tratamiento-de-la-informacion" "ud06/03-3-almacenamiento-de-la-informacion" "ud06/04-4-principales-amenazas-a-la-informacion" "ud06/05-5-contrasenas-y-autenticacion" "ud06/06-6-proteccion-del-puesto-de-trabajo" >}}
+
 ## Ejercicio 1: Pilares de la Seguridad de la Información
 Relaciona cada pilar de la triada **CIA** con su definición y un ejemplo práctico.
 
@@ -26,7 +28,7 @@ Clasifica los siguientes datos en **públicos**, **internos**, **confidenciales*
 ---
 
 ## Ejercicio 3: Amenazas Digitales
-Indica si los siguientes casos corresponden a **phishing**, **malware** o **otro tipo de ataque**:
+Indica si los siguientes casos corresponden a **{{< g "phishing" "phishing" >}}**, **{{< g "malware" "malware" >}}** o **otro tipo de ataque**:
 
 1. Recibes un correo con un enlace que imita a tu banco. → __________  
 2. Un programa bloquea tus archivos y pide un rescate. → __________  
@@ -36,13 +38,13 @@ Indica si los siguientes casos corresponden a **phishing**, **malware** o **otro
 ---
 
 ## Ejercicio 4: Buenas Prácticas de Seguridad
-Marca con ✔ las medidas que consideres **buenas prácticas** de ciberseguridad:
+Marca con ✔ las medidas que consideres **buenas prácticas** de {{< g "ciberseguridad" "ciberseguridad" >}}:
 
 - [ ] Usar la misma contraseña en todas las cuentas.  
-- [ ] Activar la autenticación multifactor (MFA).  
+- [ ] Activar la {{< g "mfa" "autenticación multifactor" >}} (MFA).  
 - [ ] Descargar archivos adjuntos de remitentes desconocidos.  
 - [ ] Mantener el software actualizado.  
-- [ ] Realizar copias de seguridad periódicas.  
+- [ ] Realizar {{< g "backup" "copias de seguridad" >}} periódicas.  
 - [ ] Compartir credenciales con compañeros de confianza.  
 
 ---

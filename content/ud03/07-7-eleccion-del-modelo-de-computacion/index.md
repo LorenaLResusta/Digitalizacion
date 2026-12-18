@@ -5,9 +5,9 @@ weight = 7
 
 ## 7.1 Factores técnicos
 
-La elección de un modelo de computación, ya sea **nube pública, privada, híbrida o comunitaria**, depende en gran medida de factores técnicos relacionados con las necesidades operativas y la infraestructura existente. Entre los aspectos más importantes están la **compatibilidad de aplicaciones**, la **capacidad de integración con sistemas heredados**, la **latencia aceptable** y la **capacidad de procesamiento y almacenamiento requerida**. Por ejemplo, una aplicación que requiere respuesta en tiempo real puede beneficiarse de un modelo **híbrido** o **edge/fog computing** para reducir **latencia**.
+La elección de un modelo de computación, ya sea **{{< g "publica" "nube pública" >}}, privada, híbrida o comunitaria**, depende en gran medida de factores técnicos relacionados con las necesidades operativas y la infraestructura existente. Entre los aspectos más importantes están la **compatibilidad de aplicaciones**, la **capacidad de integración con sistemas heredados**, la **{{< g "latencia" "latencia" >}} aceptable** y la **capacidad de procesamiento y almacenamiento requerida**. Por ejemplo, una aplicación que requiere respuesta en tiempo real puede beneficiarse de un modelo **híbrido** o **edge/{{< g "fog" "fog computing" >}}** para reducir **latencia**.
 
-También se debe considerar la **resiliencia y redundancia**: si la empresa depende de sistemas críticos, necesitará un modelo que permita recuperación ante desastres y alta disponibilidad, lo que puede inclinar la elección hacia nubes **privadas** o **híbridas** con nodos redundantes. La **virtualización y contenedorización** de aplicaciones es otro factor técnico clave, ya que facilita la migración entre distintos entornos sin interrumpir operaciones.
+También se debe considerar la **resiliencia y redundancia**: si la empresa depende de sistemas críticos, necesitará un modelo que permita recuperación ante desastres y alta disponibilidad, lo que puede inclinar la elección hacia nubes **privadas** o **híbridas** con nodos redundantes. La **{{< g "virtualizacion" "virtualización" >}} y contenedorización** de aplicaciones es otro factor técnico clave, ya que facilita la migración entre distintos entornos sin interrumpir operaciones.
 
 **Ejemplos y casos reales:**
 * **Ejemplo:** **Netflix** utiliza una arquitectura **híbrida** para equilibrar **streaming** en tiempo real y análisis global de datos, integrando legacy con edge.
@@ -26,13 +26,13 @@ También se debe considerar la **resiliencia y redundancia**: si la empresa depe
 
 ## 7.2 Factores económicos
 
-Los **factores económicos** son decisivos al elegir un modelo de computación. La **nube pública** suele ser más atractiva por su **pago por uso**, eliminando **costes** de infraestructura inicial y mantenimiento. La **nube privada**, en cambio, requiere inversión en **servidores dedicados**, licencias, personal y energía, aunque puede ofrecer mayor control y **seguridad**. El modelo **híbrido** permite equilibrar **coste** y rendimiento, asignando cargas críticas a la **nube privada** y el resto a la pública.
+Los **factores económicos** son decisivos al elegir un modelo de computación. La **nube pública** suele ser más atractiva por su **{{< g "pagouso" "pago por uso" >}}**, eliminando **costes** de infraestructura inicial y mantenimiento. La **nube privada**, en cambio, requiere inversión en **servidores dedicados**, licencias, personal y energía, aunque puede ofrecer mayor control y **seguridad**. El modelo **híbrido** permite equilibrar **coste** y rendimiento, asignando cargas críticas a la **nube privada** y el resto a la pública.
 
-Es importante evaluar el **retorno de inversión (ROI)**, considerando tanto el ahorro en hardware y personal como los **costes** de migración, capacitación y mantenimiento. También hay que analizar los **costes de escalabilidad futura**, ya que empresas en crecimiento pueden beneficiarse de modelos flexibles que ajusten recursos automáticamente según demanda. Otro factor económico es la **optimización del consumo energético**, que impacta en empresas con grandes centros de datos locales.
+Es importante evaluar el **retorno de inversión ({{< g "roi" "ROI" >}})**, considerando tanto el ahorro en hardware y personal como los **costes** de migración, capacitación y mantenimiento. También hay que analizar los **costes de {{< g "escalabilidad" "escalabilidad" >}} futura**, ya que empresas en crecimiento pueden beneficiarse de modelos flexibles que ajusten recursos automáticamente según demanda. Otro factor económico es la **optimización del consumo energético**, que impacta en empresas con grandes centros de datos locales.
 
 **Ejemplos y casos reales:**
 * **Ejemplo:** **Spotify** utiliza **nube pública** para escalar usuarios en picos de demanda, reduciendo **costes** de infraestructura en 50%.
-* **Caso real:** **Walmart** combina **nube pública** y **privada** para optimizar **costes** en logística y análisis de datos, ahorrando millones anuales.
+* **Caso real:** **Walmart** combina **nube pública** y **privada** para optimizar **costes** en logística y {{< g "analytics" "análisis de datos" >}}, ahorrando millones anuales.
 * **Enlace:** [Coste de la nube - Microsoft](https://learn.microsoft.com/es-es/azure/cost-management-billing/costs/) – Calculadora de TCO con escenarios reales.
 * **Tabla comparativa:**
 
@@ -47,9 +47,9 @@ Es importante evaluar el **retorno de inversión (ROI)**, considerando tanto el 
 
 ## 7.3 Factores de seguridad
 
-La **seguridad** es uno de los factores más críticos en la elección del modelo de computación. Incluye **protección de datos**, cumplimiento normativo, control de accesos y **cifrado**. Las empresas que manejan información sensible, como bancos, hospitales o instituciones gubernamentales, suelen optar por **nubes privadas o híbridas**, donde pueden controlar quién accede a los datos y aplicar políticas estrictas de **seguridad**.
+La **seguridad** es uno de los factores más críticos en la elección del modelo de computación. Incluye **protección de datos**, cumplimiento normativo, control de accesos y **{{< g "cifrado" "cifrado" >}}**. Las empresas que manejan información sensible, como bancos, hospitales o instituciones gubernamentales, suelen optar por **nubes privadas o híbridas**, donde pueden controlar quién accede a los datos y aplicar políticas estrictas de **seguridad**.
 
-Además, la **seguridad** no se limita al almacenamiento, sino que abarca **transmisión de datos**, autenticación y monitoreo constante. Los modelos públicos requieren confianza en los proveedores y revisiones periódicas de certificaciones de **seguridad**, como **ISO 27001** o **SOC 2**. También hay que considerar la **resiliencia frente a ciberataques** y la capacidad de implementar **copias de seguridad** y recuperación ante desastres.
+Además, la **seguridad** no se limita al almacenamiento, sino que abarca **transmisión de datos**, autenticación y monitoreo constante. Los modelos públicos requieren confianza en los proveedores y revisiones periódicas de certificaciones de **seguridad**, como **ISO 27001** o **SOC 2**. También hay que considerar la **resiliencia frente a ciberataques** y la capacidad de implementar **{{< g "backup" "copias de seguridad" >}}** y recuperación ante desastres.
 
 **Ejemplos y casos reales:**
 * **Ejemplo:** **Capital One** migró parte de su infraestructura a la **nube pública**, implementando controles estrictos de **cifrado** y monitoreo para banca segura.

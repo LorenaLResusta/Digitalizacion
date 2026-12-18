@@ -1,0 +1,212 @@
+{
+ "td": {
+  "t": "Transformación digital",
+  "d": "Cambio profundo de una organización al usar la tecnología digital en todos sus procesos, no solo comprar ordenadores: cambia cómo trabaja, vende y decide.",
+  "s": "ud01/01-1-digitalizacion-y-transformacion"
+ },
+ "itot": {
+  "t": "IT y OT",
+  "d": "IT son los sistemas de información de la oficina (datos, redes, aplicaciones); OT son los que controlan equipos físicos (máquinas, sensores, líneas de producción).",
+  "s": "ud01/03-3-entornos-it-y-ot"
+ },
+ "scada": {
+  "t": "SCADA",
+  "d": "Sistema que supervisa y controla a distancia una instalación industrial (una planta, una red de agua) mediante sensores y pantallas.",
+  "s": "ud01/03-3-entornos-it-y-ot"
+ },
+ "plc": {
+  "t": "PLC",
+  "d": "Autómata programable: ordenador robusto que controla máquinas industriales leyendo sensores y activando motores o válvulas.",
+  "s": "ud01/03-3-entornos-it-y-ot"
+ },
+ "thd": {
+  "t": "Tecnologías habilitadoras digitales (THD)",
+  "d": "Tecnologías clave (IoT, IA, nube, big data, ciberseguridad, blockchain…) que hacen posible la transformación digital.",
+  "s": "ud02/01-1-tecnologias-habilitadoras-digitales"
+ },
+ "iot": {
+  "t": "Internet de las cosas (IoT)",
+  "d": "Objetos cotidianos con sensores y conexión a Internet (un termostato, una máquina) que envían datos y reciben órdenes.",
+  "s": "ud02/01-1-tecnologias-habilitadoras-digitales"
+ },
+ "arvr": {
+  "t": "Realidad aumentada y virtual",
+  "d": "La aumentada superpone información digital a lo que ves con la cámara; la virtual te sumerge por completo en un entorno generado por ordenador.",
+  "s": "ud02/01-1-tecnologias-habilitadoras-digitales"
+ },
+ "gemelo": {
+  "t": "Gemelo digital",
+  "d": "Réplica virtual de un objeto o proceso real que se alimenta con sus datos y permite simular y predecir qué le pasará.",
+  "s": "ud02/03-3-las-thd-y-la-economia-sostenible"
+ },
+ "blockchain": {
+  "t": "Blockchain",
+  "d": "Registro compartido y encadenado de operaciones que nadie puede modificar a escondidas, porque lo guardan muchos participantes a la vez.",
+  "s": "ud02/03-3-las-thd-y-la-economia-sostenible"
+ },
+ "impresion3d": {
+  "t": "Impresión 3D",
+  "d": "Fabricación añadiendo material capa a capa a partir de un modelo digital, útil para prototipos y piezas a medida.",
+  "s": "ud02/03-3-las-thd-y-la-economia-sostenible"
+ },
+ "5g": {
+  "t": "5G",
+  "d": "Quinta generación de telefonía móvil: más velocidad, muy poca latencia y capacidad para conectar muchísimos dispositivos.",
+  "s": "ud02/04-4-mercados-generados-por-las-thd"
+ },
+ "nube": {
+  "t": "Computación en la nube",
+  "d": "Usar servidores, almacenamiento o programas de otra empresa a través de Internet, pagando solo por lo que se consume.",
+  "s": "ud03/01-1-computacion-en-la-nube"
+ },
+ "virtualizacion": {
+  "t": "Virtualización",
+  "d": "Tecnología que permite ejecutar varios «ordenadores virtuales» independientes sobre una única máquina física.",
+  "s": "ud03/01-1-computacion-en-la-nube"
+ },
+ "pagouso": {
+  "t": "Pago por uso",
+  "d": "Modelo de pago de la nube: se factura según el consumo real (horas de servidor, gigas almacenados) y no por una compra inicial.",
+  "s": "ud03/01-1-computacion-en-la-nube"
+ },
+ "escalabilidad": {
+  "t": "Escalabilidad",
+  "d": "Capacidad de un sistema para crecer (o reducirse) según la demanda sin rediseñarlo.",
+  "s": "ud03/02-2-modelos-de-nube"
+ },
+ "publica": {
+  "t": "Nube pública, privada e híbrida",
+  "d": "Pública: la comparte un proveedor con muchos clientes. Privada: es exclusiva de una organización. Híbrida: combina ambas.",
+  "s": "ud03/02-2-modelos-de-nube"
+ },
+ "iaas": {
+  "t": "IaaS, PaaS y SaaS",
+  "d": "Tres niveles de servicio en la nube: infraestructura (servidores), plataforma (para desarrollar) y software (aplicaciones listas para usar).",
+  "s": "ud03/03-3-servicios-en-la-nube"
+ },
+ "edge": {
+  "t": "Edge computing",
+  "d": "Procesar los datos cerca de donde se generan (en el propio dispositivo o cerca) en lugar de enviarlos a un centro de datos lejano.",
+  "s": "ud03/05-5-edge-computing"
+ },
+ "latencia": {
+  "t": "Latencia",
+  "d": "Tiempo que tarda un dato en ir de un punto a otro y volver. Cuanto menor, más rápida se siente la respuesta.",
+  "s": "ud03/05-5-edge-computing"
+ },
+ "fog": {
+  "t": "Fog computing",
+  "d": "Capa intermedia entre los dispositivos y la nube que procesa y filtra datos en la red local para aliviar la nube.",
+  "s": "ud03/06-6-fog-computing-y-mist-computing"
+ },
+ "roi": {
+  "t": "ROI",
+  "d": "Retorno de la inversión: cuánto se gana respecto a lo que se ha invertido.",
+  "s": "ud03/08-8-uso-de-nube-y-la-rentabilidad-de-la"
+ },
+ "ia": {
+  "t": "Inteligencia artificial",
+  "d": "Sistemas informáticos capaces de realizar tareas que suelen requerir inteligencia humana: reconocer imágenes, entender el lenguaje o tomar decisiones.",
+  "s": "ud04/01-1-inteligencia-artificial-ia"
+ },
+ "ml": {
+  "t": "Aprendizaje automático",
+  "d": "Rama de la IA en la que el sistema aprende patrones a partir de ejemplos (datos) en vez de seguir reglas escritas a mano.",
+  "s": "ud04/02-2-como-aprende-una-ia"
+ },
+ "dl": {
+  "t": "Aprendizaje profundo",
+  "d": "Aprendizaje automático con redes neuronales de muchas capas; es la base del reconocimiento de imágenes o de voz.",
+  "s": "ud04/02-2-como-aprende-una-ia"
+ },
+ "algoritmo": {
+  "t": "Algoritmo",
+  "d": "Secuencia ordenada de pasos para resolver un problema o realizar una tarea.",
+  "s": "ud04/02-2-como-aprende-una-ia"
+ },
+ "sesgo": {
+  "t": "Sesgo",
+  "d": "Error sistemático de un modelo de IA, normalmente heredado de datos incompletos o prejuiciosos, que le lleva a tratar peor a ciertos grupos.",
+  "s": "ud04/03-3-la-ia-y-los-datos"
+ },
+ "bigdata": {
+  "t": "Big Data",
+  "d": "Conjuntos de datos tan grandes, variados y rápidos de generar que no se pueden tratar con las herramientas habituales.",
+  "s": "ud05/01-1-introduccion-al-big-data"
+ },
+ "cicloDato": {
+  "t": "Ciclo de vida del dato",
+  "d": "Etapas por las que pasa un dato: se genera, se recoge, se almacena, se procesa, se usa y finalmente se archiva o se borra.",
+  "s": "ud05/02-2-ciclo-de-vida-del-dato"
+ },
+ "datascience": {
+  "t": "Ciencia de datos",
+  "d": "Disciplina que combina estadística, programación y conocimiento del negocio para extraer conclusiones útiles de los datos.",
+  "s": "ud05/03-3-ciencia-de-datos-data-science"
+ },
+ "analytics": {
+  "t": "Análisis de datos",
+  "d": "Examinar datos para describir lo ocurrido, entender por qué y apoyar decisiones (Data Analytics).",
+  "s": "ud05/04-4-analisis-de-datos-data-analytics"
+ },
+ "datalake": {
+  "t": "Data lake y data warehouse",
+  "d": "El data lake guarda datos en bruto de cualquier tipo; el data warehouse guarda datos ya limpios y organizados para informes.",
+  "s": "ud05/05-5-almacenamiento-de-big-data-en-la-nube"
+ },
+ "ciberseguridad": {
+  "t": "Ciberseguridad",
+  "d": "Conjunto de medidas para proteger sistemas, redes y datos frente a accesos, daños o robos no autorizados.",
+  "s": "ud06/01-1-seguridad-y-privacidad-de-la"
+ },
+ "rgpd": {
+  "t": "RGPD",
+  "d": "Reglamento europeo de protección de datos personales: dice qué datos se pueden recoger, para qué y qué derechos tienen las personas.",
+  "s": "ud06/01-1-seguridad-y-privacidad-de-la"
+ },
+ "cifrado": {
+  "t": "Cifrado",
+  "d": "Transformar un mensaje con una clave para que solo pueda leerlo quien tenga la clave adecuada.",
+  "s": "ud06/02-2-tratamiento-de-la-informacion"
+ },
+ "backup": {
+  "t": "Copia de seguridad",
+  "d": "Copia de los datos guardada en otro lugar para poder recuperarlos si se pierden, se estropean o los secuestra un ransomware.",
+  "s": "ud06/03-3-almacenamiento-de-la-informacion"
+ },
+ "phishing": {
+  "t": "Phishing",
+  "d": "Engaño por correo, mensaje o web falsa para que la víctima entregue contraseñas o datos haciéndose pasar por una entidad de confianza.",
+  "s": "ud06/04-4-principales-amenazas-a-la-informacion"
+ },
+ "ransomware": {
+  "t": "Ransomware",
+  "d": "Programa malicioso que cifra los archivos de la víctima y pide un rescate para devolverlos.",
+  "s": "ud06/04-4-principales-amenazas-a-la-informacion"
+ },
+ "malware": {
+  "t": "Malware",
+  "d": "Cualquier programa creado para dañar, espiar o controlar un equipo sin permiso (virus, troyanos, ransomware…).",
+  "s": "ud06/04-4-principales-amenazas-a-la-informacion"
+ },
+ "ingsocial": {
+  "t": "Ingeniería social",
+  "d": "Manipular a las personas, y no a las máquinas, para que revelen información o den acceso.",
+  "s": "ud06/04-4-principales-amenazas-a-la-informacion"
+ },
+ "mfa": {
+  "t": "Autenticación multifactor (MFA)",
+  "d": "Comprobar la identidad con dos o más pruebas distintas: algo que sabes (contraseña), algo que tienes (móvil) o algo que eres (huella).",
+  "s": "ud06/05-5-contrasenas-y-autenticacion"
+ },
+ "okr": {
+  "t": "OKR",
+  "d": "Método para fijar objetivos (Objectives) medibles mediante resultados clave (Key Results).",
+  "s": "ud07/03-3-metodologia-okr"
+ },
+ "canvas": {
+  "t": "Modelo Canvas",
+  "d": "Plantilla de una página con nueve bloques (clientes, propuesta de valor, canales, ingresos…) para describir cómo funciona un negocio.",
+  "s": "ud07/05-5-modelo-canvas"
+ }
+}

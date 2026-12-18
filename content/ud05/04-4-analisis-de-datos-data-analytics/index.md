@@ -3,15 +3,15 @@ title = "4. Análisis de datos (Data Analytics)"
 weight = 4
 +++
 
-Si el Big Data es la acumulación masiva de información, el **análisis de datos** es el proceso de “interrogar” a esos datos para obtener respuestas. Sin análisis, los datos son solo ruido.
+Si el {{< g "bigdata" "Big Data" >}} es la acumulación masiva de información, el **análisis de datos** es el proceso de “interrogar” a esos datos para obtener respuestas. Sin análisis, los datos son solo ruido.
 
 ## 4.1. Niveles de análisis: del pasado al futuro
 
-El análisis de datos no es un bloque monolítico, sino un proceso evolutivo que gana en complejidad y valor estratégico. Todo comienza con el **análisis descriptivo**, que mira por el retrovisor para responder a la pregunta *¿qué pasó?* mediante estadísticas, resúmenes e informes históricos. Una vez comprendido el pasado, las organizaciones maduras avanzan hacia el **análisis predictivo**, utilizando técnicas de aprendizaje automático para estimar probabilidades futuras y responder a *¿qué pasará?* (por ejemplo, estimando la demanda de stock). La cumbre de este proceso es el **análisis prescriptivo**, que va un paso más allá: no solo predice el futuro, sino que recomienda acciones concretas para optimizar los resultados, respondiendo a la pregunta crucial *¿qué deberíamos hacer?*.
+El análisis de datos no es un bloque monolítico, sino un proceso evolutivo que gana en complejidad y valor estratégico. Todo comienza con el **análisis descriptivo**, que mira por el retrovisor para responder a la pregunta *¿qué pasó?* mediante estadísticas, resúmenes e informes históricos. Una vez comprendido el pasado, las organizaciones maduras avanzan hacia el **análisis predictivo**, utilizando técnicas de {{< g "ml" "aprendizaje automático" >}} para estimar probabilidades futuras y responder a *¿qué pasará?* (por ejemplo, estimando la demanda de stock). La cumbre de este proceso es el **análisis prescriptivo**, que va un paso más allá: no solo predice el futuro, sino que recomienda acciones concretas para optimizar los resultados, respondiendo a la pregunta crucial *¿qué deberíamos hacer?*.
 
 ## 4.2. Convergencia tecnológica
 
-En la actualidad, estas disciplinas no operan en el vacío, sino que convergen para potenciar su impacto. El **Big Data** proporciona la infraestructura y la materia prima masiva; la **analítica y minería de datos** ofrecen las técnicas para explorar y comprender esa información; y la **Inteligencia Artificial** aporta algoritmos capaces de aprender patrones complejos. Una analogía útil para entender esta simbiosis es imaginar un vehículo: el Big Data es el **combustible** necesario, la IA actúa como el **motor** que impulsa la decisión y la acción, y la analítica sirve como sistema de **navegación** que guía hacia la ruta más eficiente.
+En la actualidad, estas disciplinas no operan en el vacío, sino que convergen para potenciar su impacto. El **Big Data** proporciona la infraestructura y la materia prima masiva; la **analítica y minería de datos** ofrecen las técnicas para explorar y comprender esa información; y la **Inteligencia Artificial** aporta {{< g "algoritmo" "algoritmos" >}} capaces de aprender patrones complejos. Una analogía útil para entender esta simbiosis es imaginar un vehículo: el Big Data es el **combustible** necesario, la IA actúa como el **motor** que impulsa la decisión y la acción, y la analítica sirve como sistema de **navegación** que guía hacia la ruta más eficiente.
 
 ## 4.3. Visualización y herramientas
 

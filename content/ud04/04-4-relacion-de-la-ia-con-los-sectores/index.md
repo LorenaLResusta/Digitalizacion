@@ -3,13 +3,13 @@ title = "4. Relación de la IA con los sectores productivos"
 weight = 4
 +++
 
-La inteligencia artificial no es una disciplina aislada: su valor real aparece cuando se aplica en procesos productivos y cadenas de valor. La sección 4 explora cómo la IA interactúa con sectores productivos (manufactura, salud, agro, finanzas, energía), la relación entre minería de datos e IA, el proceso típico de minería, los tipos de minería (descriptiva, predictiva, prescriptiva) y ejemplos prácticos con herramientas habituales.
+La {{< g "ia" "inteligencia artificial" >}} no es una disciplina aislada: su valor real aparece cuando se aplica en procesos productivos y cadenas de valor. La sección 4 explora cómo la IA interactúa con sectores productivos (manufactura, salud, agro, finanzas, energía), la relación entre minería de datos e IA, el proceso típico de minería, los tipos de minería (descriptiva, predictiva, prescriptiva) y ejemplos prácticos con herramientas habituales.
 
 ## 4.1 Relación de la IA con los sectores productivos
 
-La **IA transforma modelos de negocio**: en manufactura mejora eficiencia y reduce costes mediante mantenimiento predictivo, en salud optimiza diagnósticos y flujos clínicos, y en agricultura permite optimizar rendimientos con visión por computador y sensores. Cada sector tiene retos y oportunidades distintos —regulación, latencia, coste— pero el patrón común es que la IA multiplica la capacidad analítica sobre datos operativos y expone nuevas palancas de valor.
+La **IA transforma modelos de negocio**: en manufactura mejora eficiencia y reduce costes mediante mantenimiento predictivo, en salud optimiza diagnósticos y flujos clínicos, y en agricultura permite optimizar rendimientos con visión por computador y sensores. Cada sector tiene retos y oportunidades distintos —regulación, {{< g "latencia" "latencia" >}}, coste— pero el patrón común es que la IA multiplica la capacidad analítica sobre datos operativos y expone nuevas palancas de valor.
 
-Desde el punto de vista operativo, la adopción exige integrar modelos con sistemas empresariales (ERP, SCADA, HIS) y definir métricas de negocio (OT‑level metrics, tasa de defectos, tiempo medio de reparación). Las plataformas en la nube (AWS, Azure, Google Cloud) y soluciones verticales (SAS, Siemens MindSphere, Microsoft Azure IoT) facilitan la integración con infraestructuras industriales.
+Desde el punto de vista operativo, la adopción exige integrar modelos con sistemas empresariales (ERP, {{< g "scada" "SCADA" >}}, HIS) y definir métricas de negocio ({{< g "itot" "OT" >}}‑level metrics, tasa de defectos, tiempo medio de reparación). Las plataformas en la nube (AWS, Azure, Google Cloud) y soluciones verticales (SAS, Siemens MindSphere, Microsoft Azure {{< g "iot" "IoT" >}}) facilitan la integración con infraestructuras industriales.
 
 Ejemplo real: en manufactura, un sistema que combina sensores de vibración, termografía y modelos de ML detecta fallos incipientes en motores, lo que reduce tiempos de parada no planificada y ahorra costes significativos. Recursos: caso de uso de [predictive maintenance en AWS](https://aws.amazon.com/solutions/implementations/predictive-maintenance/).
 
@@ -113,7 +113,7 @@ Ejemplo real: una compañía energética usa análisis descriptivo para entender
 
 Existen patrones reproducibles por sector: en **finanzas** la minería + IA detecta fraudes y optimiza pricing; en **salud** mejora diagnóstico y priorización de pacientes; en **agro** optimiza riego y rendimiento mediante sensores y visión por computador; y en **logística** mejora rutas y planificación de inventarios. La elección de herramientas depende de escala y requisitos regulatorios: desde notebooks para prototipos a plataformas en la nube para producción.
 
-Herramientas representativas: **RapidMiner/KNIME** (no‑code/low‑code para analistas), **scikit‑learn/TensorFlow/PyTorch** (prototipado y deep learning), **Spark MLlib** (procesamiento a escala), y plataformas Cloud (SageMaker, Vertex AI, Azure ML) para despliegue. Además, visualización y BI (Power BI, Tableau) siguen siendo clave para comunicar resultados a negocio.
+Herramientas representativas: **RapidMiner/KNIME** (no‑code/low‑code para analistas), **scikit‑learn/TensorFlow/PyTorch** (prototipado y {{< g "dl" "deep learning" >}}), **Spark MLlib** (procesamiento a escala), y plataformas Cloud (SageMaker, Vertex AI, Azure ML) para despliegue. Además, visualización y BI (Power BI, Tableau) siguen siendo clave para comunicar resultados a negocio.
 
 Consideraciones: disponer de datos de calidad, métricas de negocio claras y un plan de gobernanza son requisitos no negociables; además, es importante diseñar flujos con pruebas y rollback para mitigar riesgos en producción. Recursos: comparativa de herramientas en [KDnuggets](https://www.kdnuggets.com/) y guías técnicas de proveedores cloud.
 
@@ -134,7 +134,7 @@ Ejemplo: un caso de agricultura de precisión combina sensores IoT, modelos pred
 
 ## Conceptos 
 
-- Objetivo práctico: traducir un problema de negocio a una métrica ML clara; prioriza problemas que aporten ROI medible en 3–6 meses.  
+- Objetivo práctico: traducir un problema de negocio a una métrica ML clara; prioriza problemas que aporten {{< g "roi" "ROI" >}} medible en 3–6 meses.  
 - Riesgos por sector: normativa (salud/finanzas), latencia (industrial/automoción), privacidad (telemetría/usuarios).  
 - Integración mínima: definir contratos de datos con los sistemas legados, establecer owners y SLAs de latencia/availability.  
 - Acción inmediata: prototipar un piloto con datos reales, medir coste por inferencia y ROI estimado.

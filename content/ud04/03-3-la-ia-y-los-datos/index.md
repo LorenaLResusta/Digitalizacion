@@ -14,15 +14,15 @@ Nota: Lectura de ampliación (esta sección se ha desplazado al final para lectu
 
 ---
 
-La relación entre la **IA** y los **datos** es íntima: los datos son la materia prima que define lo que un sistema puede aprender y cómo se comportará en el mundo real. Esta sección desarrolla cinco subpuntos (3.1–3.5) sobre por qué los datos importan, cómo gestionarlos en flujos a escala, la calidad en contextos Big Data, y las implicaciones de privacidad, seguridad y ética.
+La relación entre la **IA** y los **datos** es íntima: los datos son la materia prima que define lo que un sistema puede aprender y cómo se comportará en el mundo real. Esta sección desarrolla cinco subpuntos (3.1–3.5) sobre por qué los datos importan, cómo gestionarlos en flujos a escala, la calidad en contextos {{< g "bigdata" "Big Data" >}}, y las implicaciones de privacidad, seguridad y ética.
 
 ## 3.1 Importancia del dato como materia prima
 
-La **importancia del dato** en IA no puede subestimarse: son los ejemplos, las etiquetas y los metadatos los que permiten transformar hipótesis en modelos prácticos. Un buen diseño de datos incluye **representatividad**, balance entre clases relevantes y metadatos que describan procedencia y contexto. Si los datos son escasos o sesgados, incluso los mejores algoritmos producirán resultados poco fiables o discriminatorios. Por ello, las organizaciones maduras invierten en procesos de captura, flujos de limpieza y auditorías de calidad antes de escalar un modelo.
+La **importancia del dato** en IA no puede subestimarse: son los ejemplos, las etiquetas y los metadatos los que permiten transformar hipótesis en modelos prácticos. Un buen diseño de datos incluye **representatividad**, balance entre clases relevantes y metadatos que describan procedencia y contexto. Si los datos son escasos o sesgados, incluso los mejores {{< g "algoritmo" "algoritmos" >}} producirán resultados poco fiables o discriminatorios. Por ello, las organizaciones maduras invierten en procesos de captura, flujos de limpieza y auditorías de calidad antes de escalar un modelo.
 
 En práctica, los datos alimentan decisiones en todas las fases: el **entrenamiento** depende de ejemplos etiquetados y balanceados; la **validación** exige conjuntos que simulen producción; y la **monitorización** necesita métricas de calidad de entrada para detectar drift. Por ejemplo, en proyectos médicos se emplean dobles lecturas por expertos y controles de calidad para asegurar que las etiquetas reflejen diagnósticos clínicos reales.
 
-Invertir en datos también significa medir su coste: etiquetado humano, almacenamiento y gobernanza tienen impacto presupuestario. A la hora de priorizar proyectos, conviene estimar el ROI del esfuerzo de recopilación frente al beneficio esperado, y comenzar por **pilotos** que validen hipótesis con conjuntos reducidos y de alta calidad antes de escalar.
+Invertir en datos también significa medir su coste: etiquetado humano, almacenamiento y gobernanza tienen impacto presupuestario. A la hora de priorizar proyectos, conviene estimar el {{< g "roi" "ROI" >}} del esfuerzo de recopilación frente al beneficio esperado, y comenzar por **pilotos** que validen hipótesis con conjuntos reducidos y de alta calidad antes de escalar.
 
 Finalmente, los datos deben considerarse un activo gestionado: definir propietarios, políticas de retención y procesos de acceso garantiza que la materia prima esté disponible y documentada para futuros entrenamientos y auditorías.
 
@@ -89,7 +89,7 @@ Conceptos clave
 
 Herramientas distribuidas (Spark, Beam) y almacenes como BigQuery o Snowflake permiten procesar datos a escala, pero deben complementarse con frameworks de data quality (Great Expectations) y procesos de observabilidad que detecten anomalías en tiempo real. Un sistema robusto implementa alertas que disparen retraining o tareas manuales cuando cambian las distribuciones.
 
-Ejemplo: en telemetría IoT, millones de eventos requieren filtros y agregaciones por ventana para eliminar ruido; sin esos pasos los modelos de detección de anomalías reportan demasiados falsos positivos. Telecoms y empresas industriales implementan capas de preprocesado para mejorar la señal útil antes de entrenar.
+Ejemplo: en telemetría {{< g "iot" "IoT" >}}, millones de eventos requieren filtros y agregaciones por ventana para eliminar ruido; sin esos pasos los modelos de detección de anomalías reportan demasiados falsos positivos. Telecoms y empresas industriales implementan capas de preprocesado para mejorar la señal útil antes de entrenar.
 
 Recursos didácticos: documentación de [Apache Spark](https://spark.apache.org), [BigQuery](https://cloud.google.com/bigquery) y artículos sobre data quality en [Dataversity](https://www.dataversity.net) son buenas lecturas de referencia.
 
@@ -107,7 +107,7 @@ Recursos didácticos: documentación de [Apache Spark](https://spark.apache.org)
 
 ## 3.4 Privacidad y seguridad de los datos
 
-La **privacidad** y la **seguridad** son requisitos clave en proyectos de IA. Técnicas como **anonimización**, **enmascaramiento**, **differential privacy** y **federated learning** reducen riesgos cuando se trabaja con datos sensibles. Complementariamente, controles operativos —cifrado, gestión de identidades y permisos, auditorías— son imprescindibles para cumplir normativas y proteger activos.
+La **privacidad** y la **seguridad** son requisitos clave en proyectos de IA. Técnicas como **anonimización**, **enmascaramiento**, **differential privacy** y **federated learning** reducen riesgos cuando se trabaja con datos sensibles. Complementariamente, controles operativos —{{< g "cifrado" "cifrado" >}}, gestión de identidades y permisos, auditorías— son imprescindibles para cumplir normativas y proteger activos.
 
 La elección técnica debe adecuarse al caso: **differential privacy** es útil cuando se liberan agregados protegidos; **federated learning** permite entrenar sin centralizar datos; y los enclaves de ejecución o hardware de confianza son apropiados cuando se requiere procesar datos críticos en entornos seguros. El cumplimiento con GDPR y otros marcos exige además documentación y procesos (consentimiento, DPIAs).
 

@@ -3,16 +3,18 @@ title = "Reto THD"
 weight = 7
 +++
 
+{{< repasa "ud02/01-1-tecnologias-habilitadoras-digitales" "ud02/02-2-las-thd-en-el-desarrollo-de-productos" "ud02/03-3-las-thd-y-la-economia-sostenible" "ud02/04-4-mercados-generados-por-las-thd" "ud02/05-5-thd-emergentes" >}}
+
 ## Objetivo (UD02)
 
-Caracterizar y aplicar las Tecnologías Habilitadoras Digitales (THD) en el contexto de Moda Urbana. Selecciona 2–3 THD (p. ej., IoT/RFID, IA/ML, Big Data/Analítica, Nube/Edge/5G, RA/RV, Blockchain, Impresión 3D, Ciberseguridad IT/OT, Gemelos digitales, Robótica colaborativa) y define casos de uso con valor claro para negocio y cliente.
+Caracterizar y aplicar las Tecnologías Habilitadoras Digitales ({{< g "thd" "THD" >}}) en el contexto de Moda Urbana. Selecciona 2–3 THD (p. ej., {{< g "iot" "IoT" >}}/RFID, IA/ML, {{< g "bigdata" "Big Data" >}}/Analítica, Nube/Edge/{{< g "5g" "5G" >}}, RA/RV, Blockchain, Impresión 3D, Ciberseguridad IT/{{< g "itot" "OT" >}}, Gemelos digitales, Robótica colaborativa) y define casos de uso con valor claro para negocio y cliente.
 
 ## THD y capas (qué usar y para qué)
 
 - IoT/RFID: sensores y etiquetas para stock en tiempo real, condiciones de transporte y mantenimiento.
 - IA/ML: recomendaciones, previsión de demanda, detección de fraude/devoluciones anómalas.
 - Big Data/Analítica: métricas unificadas (único punto de verdad), paneles y decisiones casi en tiempo real.
-- Nube/Edge/5G: procesamiento en el borde para baja latencia; escalado en nube; conectividad en tienda.
+- Nube/Edge/5G: procesamiento en el borde para baja {{< g "latencia" "latencia" >}}; escalado en nube; conectividad en tienda.
 - RA/RV: probadores aumentados, formación y soporte de mantenimiento.
 - Blockchain: trazabilidad de proveedores, certificados de prendas y cadena de custodia.
 - Impresión 3D: útiles y repuestos rápidos; pilotos de personalización limitada.
@@ -34,8 +36,8 @@ Caracterizar y aplicar las Tecnologías Habilitadoras Digitales (THD) en el cont
 - IoT/RFID y logística.
 - Datos y analítica (lakehouse/BI) y gobierno del dato.
 - IA/ML y personalización.
-- Ciberseguridad (IT y OT) y privacidad (RGPD/consentimiento).
-- RA/RV, impresión 3D, blockchain y gemelos digitales (si aplica al caso).
+- Ciberseguridad (IT y OT) y privacidad ({{< g "rgpd" "RGPD" >}}/consentimiento).
+- RA/RV, {{< g "impresion3d" "impresión 3D" >}}, {{< g "blockchain" "blockchain" >}} y {{< g "gemelo" "gemelos digitales" >}} (si aplica al caso).
 
 ## Entregables (UD02)
 

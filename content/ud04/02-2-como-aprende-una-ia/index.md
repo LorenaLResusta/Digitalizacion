@@ -12,7 +12,7 @@ cómo aprende un modelo
 - Pérdida: medimos el error entre la predicción y la realidad con una función de pérdida (loss).
 - Optimización: ajustamos los parámetros para minimizar esa pérdida (p. ej., con gradiente/Adam).
 - Evaluación: comprobamos el rendimiento con un conjunto de validación y métricas adecuadas al problema.
-- Despliegue y operación: servimos el modelo para inferencia y monitorizamos su comportamiento (drift, latencia, coste).
+- Despliegue y operación: servimos el modelo para inferencia y monitorizamos su comportamiento (drift, {{< g "latencia" "latencia" >}}, coste).
 
 ## Ejemplos, casos, enlaces y tabla resumen
 
@@ -204,7 +204,7 @@ Casos propuestos (PYME/servicios)
 - Caso: Detección temprana de churn o impagos
   - Datos mínimos: alta/baja, uso, incidencias, pagos.
   - Solución: árboles/GBM con variables de actividad y recencia.
-  - Métrica: recall en el decil superior y ROI de retención.
+  - Métrica: recall en el decil superior y {{< g "roi" "ROI" >}} de retención.
   - Esfuerzo/herramientas: M; scikit‑learn/XGBoost + campañas en CRM.
 
 - Caso: OCR de facturas y extracción de campos
