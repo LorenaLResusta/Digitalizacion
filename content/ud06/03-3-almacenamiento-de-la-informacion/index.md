@@ -43,7 +43,7 @@ graph LR
 
 _Combinación de tipos de copia y validación periódica._
 
-Las copias de seguridad (backups) son la herramienta más efectiva para garantizar la continuidad del negocio y la recuperación de la información tras un incidente. Representan la última línea de defensa frente a ataques como el ransomware o a fallos de hardware.
+Las copias de seguridad (backups) son la herramienta más efectiva para garantizar la continuidad del negocio y la recuperación de la información tras un incidente. Representan la última línea de defensa frente a ataques como el {{< g "ransomware" "ransomware" >}} o a fallos de hardware.
 
 ### Copia completa
 
@@ -205,7 +205,7 @@ graph LR
 _Riesgos por borrado inadecuado y mitigaciones._
 
 - Prevención de fugas: muchos incidentes surgen al vender o reciclar equipos sin borrado adecuado.
-- Cumplimiento normativo: el RGPD exige la supresión efectiva de datos personales cuando dejan de ser necesarios.
+- Cumplimiento normativo: el {{< g "rgpd" "RGPD" >}} exige la supresión efectiva de datos personales cuando dejan de ser necesarios.
 - Optimización de recursos: libera espacio sin comprometer la seguridad.
 
 Conceptos clave: **prevención de fugas**, **cumplimiento RGPD**, **retención y borrado**.

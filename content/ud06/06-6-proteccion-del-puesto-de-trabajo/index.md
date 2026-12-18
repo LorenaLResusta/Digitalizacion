@@ -42,7 +42,7 @@ _Controles físicos típicos para el puesto y la sala._
 
 Conceptos clave: **control de accesos**, **CCTV**, **mesa limpia**, **pantalla bloqueada**, **anclaje de equipos**, **SAI/UPS**, **destrucción certificada**.
 
-Caso real: a un docente le sustrajeron el portátil en una biblioteca. El equipo estaba anclado y cifrado (BitLocker con TPM) y la sesión bloqueada. Se reportó el incidente, se activó el borrado remoto y no fue necesario notificar brecha porque no existía acceso a datos sin credenciales.
+Caso real: a un docente le sustrajeron el portátil en una biblioteca. El equipo estaba anclado y {{< g "cifrado" "cifrado" >}} (BitLocker con TPM) y la sesión bloqueada. Se reportó el incidente, se activó el borrado remoto y no fue necesario notificar brecha porque no existía acceso a datos sin credenciales.
 
 ## 6.2. Medidas de protección lógica
 
@@ -57,16 +57,16 @@ Controles esenciales en el puesto:
 - Antimalware/EDR/XDR: protección en tiempo real, análisis de comportamiento, aislamiento del equipo, bloqueo de procesos y contención de brotes; orquestación con el SOC/SIEM.
 - Cifrado de disco y claves: BitLocker/FileVault con TPM, recuperación de claves custodiada, cifrado de perfiles y datos sensibles.
 - Control de aplicaciones y dispositivos: allowlisting (AppLocker/WDAC), bloqueo de macros no firmadas, control de puertos/USB, impresoras y Bluetooth según riesgo.
-- Identidad y acceso: eliminación de administradores locales, MFA y acceso condicional, PAM para tareas elevadas, sesiones just‑in‑time y registros de auditoría.
+- Identidad y acceso: eliminación de administradores locales, {{< g "mfa" "MFA" >}} y acceso condicional, PAM para tareas elevadas, sesiones just‑in‑time y registros de auditoría.
 - Navegación y correo seguros: listas de bloqueo, filtrado de URL, aislamiento de navegador, protección de adjuntos y enlaces (sandboxing), DMARC/SPF/DKIM en correo.
 - MDM/UEM y movilidad: políticas coherentes para Windows/macOS/Linux/iOS/Android, separación de datos (containerization), borrado selectivo, cumplimiento antes de acceso.
-- Copias y recuperación en endpoint: respaldo de perfiles críticos, restauración verificada y procedimientos de contingencia ante ransomware.
+- Copias y recuperación en endpoint: respaldo de perfiles críticos, restauración verificada y procedimientos de contingencia ante {{< g "ransomware" "ransomware" >}}.
 
 Gobernanza y operación:
 
 - Inventario y clasificación de activos; alta/baja de equipos y usuarios (joiner/mover/leaver).
 - Monitorización de eventos (Sysmon/EDR/Windows Event Forwarding) hacia SIEM; alertas y playbooks de respuesta.
-- Revisiones periódicas de permisos y de postura de seguridad; pruebas de phishing y ejercicios de mesa.
+- Revisiones periódicas de permisos y de postura de seguridad; pruebas de {{< g "phishing" "phishing" >}} y ejercicios de mesa.
 
 ```mermaid
 graph LR
@@ -84,3 +84,5 @@ Conceptos clave: **hardening**, **parcheo continuo**, **EDR/XDR**, **cifrado de 
 Caso real: una campaña de ransomware alcanzó a varios equipos por phishing. Los usuarios no tenían privilegios locales, el EDR aisló los hosts afectados y las copias permitieron restaurar perfiles en horas sin pagar rescate; el análisis posterior ajustó reglas de bloqueo de macros y reforzó el filtro de correo.
 
 ---
+
+{{< practicaen "ud06/08-ejercicios" "ud06/09-tareas-planes-de-gestion-de-riesgos" >}}

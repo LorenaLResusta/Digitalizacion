@@ -58,14 +58,14 @@ El acceso ubicuo no solo mejora la **productividad** individual, sino que transf
 
 ## 4.3 Educación en la nube  
 
-El modelo de pago por uso de la nube permite a las empresas ahorrar en infraestructura, mantenimiento y consumo energético. En lugar de realizar fuertes inversiones en **servidores** que pueden quedar infrautilizados, las organizaciones consumen exactamente lo que necesitan y escalan recursos en minutos según la demanda. Esto es particularmente útil en negocios con picos estacionales o repentinos aumentos de tráfico.  
+El modelo de {{< g "pagouso" "pago por uso" >}} de la nube permite a las empresas ahorrar en infraestructura, mantenimiento y consumo energético. En lugar de realizar fuertes inversiones en **servidores** que pueden quedar infrautilizados, las organizaciones consumen exactamente lo que necesitan y escalan recursos en minutos según la demanda. Esto es particularmente útil en negocios con picos estacionales o repentinos aumentos de tráfico.  
 [Educación nube 1 (enlace)](https://www.educaciontrespuntocero.com/noticias/educacion-en-la-nube/)
 
-Un ejemplo claro es **Netflix**, que migró toda su infraestructura a **Amazon Web Services (AWS)** para gestionar el consumo de millones de usuarios en todo el mundo. Gracias a la **escalabilidad** de **AWS**, la plataforma puede soportar un estreno global sin interrupciones, ajustando automáticamente los servidores disponibles. Este modelo le ha permitido reducir **costes** de infraestructura y destinar más recursos a la producción de contenidos originales, su principal ventaja competitiva.  
+Un ejemplo claro es **Netflix**, que migró toda su infraestructura a **Amazon Web Services (AWS)** para gestionar el consumo de millones de usuarios en todo el mundo. Gracias a la **{{< g "escalabilidad" "escalabilidad" >}}** de **AWS**, la plataforma puede soportar un estreno global sin interrupciones, ajustando automáticamente los servidores disponibles. Este modelo le ha permitido reducir **costes** de infraestructura y destinar más recursos a la producción de contenidos originales, su principal ventaja competitiva.  
 [Educación nube 2 (enlace)](https://cudc.edu.mx/cloud-education-el-encanto-de-la-nube-en-el-proceso-de-ensenanza-aprendizaje)
 
-La reducción de **costes** no solo aplica a grandes compañías. Startups y pymes también se benefician al acceder a herramientas que antes estaban reservadas a grandes corporaciones. El modelo **SaaS** (Software as a Service) les permite pagar suscripciones mensuales por servicios de **CRM**, **ERP** o análisis de datos sin la necesidad de adquirir licencias costosas ni equipos dedicados.  
-Además, la nube fomenta la **innovación** al dar acceso a tecnologías de **inteligencia artificial**, **machine learning** y **big data** que serían inviables de implementar en infraestructuras locales. Esto significa que empresas de cualquier tamaño pueden aprovechar algoritmos avanzados para personalizar servicios, predecir tendencias y optimizar procesos con un **coste reducido**.
+La reducción de **costes** no solo aplica a grandes compañías. Startups y pymes también se benefician al acceder a herramientas que antes estaban reservadas a grandes corporaciones. El modelo **{{< g "iaas" "SaaS" >}}** (Software as a Service) les permite pagar suscripciones mensuales por servicios de **CRM**, **ERP** o {{< g "analytics" "análisis de datos" >}} sin la necesidad de adquirir licencias costosas ni equipos dedicados.  
+Además, la nube fomenta la **innovación** al dar acceso a tecnologías de **{{< g "ia" "inteligencia artificial" >}}**, **{{< g "ml" "machine learning" >}}** y **big data** que serían inviables de implementar en infraestructuras locales. Esto significa que empresas de cualquier tamaño pueden aprovechar {{< g "algoritmo" "algoritmos" >}} avanzados para personalizar servicios, predecir tendencias y optimizar procesos con un **coste reducido**.
 [Educación nube 3 (enlace)](https://www.magisnet.com/2021/01/como-la-covid-19-y-la-nube-han-cambiado-para-siempre-el-concepto-de-educacion/)
 
 **Ejemplos y casos reales:**
@@ -92,7 +92,7 @@ La nube no solo mejora procesos internos, sino que habilita modelos de negocio c
 [Salud digital 2 (enlace)](https://clouxter.com/blog/la-salud-se-automatiza-con-la-nube/)
 
 La nube también ha permitido que gobiernos y organizaciones públicas desarrollen plataformas digitales inclusivas. Por ejemplo, el proyecto europeo **EOSC (European Open Science Cloud)** facilita que investigadores de distintos países compartan datos y colaboren en proyectos científicos de gran escala. Sin la nube, este nivel de colaboración internacional sería prácticamente imposible.  
-Finalmente, la nube está impulsando la **transformación digital** de sectores tradicionales como la banca, la educación y la **salud**, ofreciendo servicios en línea, **telemedicina** y plataformas de aprendizaje virtual. Estos avances permiten llegar a más usuarios, reducir **costes** y responder a las necesidades de una sociedad cada vez más conectada digitalmente.  
+Finalmente, la nube está impulsando la **{{< g "td" "transformación digital" >}}** de sectores tradicionales como la banca, la educación y la **salud**, ofreciendo servicios en línea, **telemedicina** y plataformas de aprendizaje virtual. Estos avances permiten llegar a más usuarios, reducir **costes** y responder a las necesidades de una sociedad cada vez más conectada digitalmente.  
 [Salud digital 3 (enlace)](https://visualmedica.com/que-opina-latam-sobre-la-salud-digital-en-la-nube/)
 
 **Ejemplos y casos reales:**
@@ -115,7 +115,7 @@ La **nube** integra **IA** y análisis de datos para procesar volúmenes masivos
 
 Caso real: **Uber** usa **Google Cloud AI** para optimizar rutas con datos en tiempo real, reduciendo tiempos de viaje en 20%. Esto combina análisis de **big data** con IA para decisiones dinámicas.
 
-En **análisis de datos**, la nube ofrece herramientas como **BigQuery** para queries masivas, integrando con **IoT** para insights predictivos. Empresas como **John Deere** emplean **Azure AI** para mantenimiento predictivo en maquinaria agrícola, previniendo fallos y ahorrando millones.
+En **análisis de datos**, la nube ofrece herramientas como **BigQuery** para queries masivas, integrando con **{{< g "iot" "IoT" >}}** para insights predictivos. Empresas como **John Deere** emplean **Azure AI** para mantenimiento predictivo en maquinaria agrícola, previniendo fallos y ahorrando millones.
 
 La **IA en nube** acelera innovación, pero requiere gestión de privacidad. Tendencias incluyen **federated learning** para datos distribuidos.
 

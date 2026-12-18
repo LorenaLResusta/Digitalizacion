@@ -3,7 +3,7 @@ title = "6. Gestión de proyectos"
 weight = 6
 +++
 
-Gestionar un proyecto de transformación digital requiere combinar planificación y adaptación. En vez de “plan perfecto”, buscamos **control del avance** y **capacidad de ajuste**.
+Gestionar un proyecto de {{< g "td" "transformación digital" >}} requiere combinar planificación y adaptación. En vez de “plan perfecto”, buscamos **control del avance** y **capacidad de ajuste**.
 
 ```mermaid
 flowchart LR

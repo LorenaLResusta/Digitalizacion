@@ -5,7 +5,7 @@ weight = 2
 
 Definir objetivos es el primer paso porque orienta todas las decisiones posteriores: qué se hace primero, qué se mide, qué se descarta y qué recursos se asignan.
 
-Un buen objetivo en transformación digital debe ser:
+Un buen objetivo en {{< g "td" "transformación digital" >}} debe ser:
 
 - **Claro**: cualquiera lo entiende.
 - **Relevante**: conectado con una necesidad real del negocio o del usuario.

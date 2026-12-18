@@ -3,6 +3,8 @@ title = "Tareas. Planes de gestión de riesgos"
 weight = 9
 +++
 
+{{< repasa "ud06/01-1-seguridad-y-privacidad-de-la" "ud06/02-2-tratamiento-de-la-informacion" "ud06/03-3-almacenamiento-de-la-informacion" "ud06/04-4-principales-amenazas-a-la-informacion" >}}
+
 ### Escenario
 
 Despacho de abogados en Sevilla con 4 empleados y un único ordenador compartido.
@@ -73,7 +75,7 @@ Elaborar un plan de gestión de riesgos para proteger la información confidenci
 #### 6.1 Medidas Técnicas
 
 * Instalar antivirus profesional (≈ 60 €).
-* Implementar copia de seguridad semanal en disco externo (≈ 80 €).
+* Implementar {{< g "backup" "copia de seguridad" >}} semanal en disco externo (≈ 80 €).
 * Crear **usuarios individuales con contraseñas seguras**.
 * Configurar WiFi WPA3 y cambiar contraseña cada 3 meses.
 
@@ -83,7 +85,7 @@ Elaborar un plan de gestión de riesgos para proteger la información confidenci
 * Debe incluir: mayúsculas, minúsculas, números y símbolos.
 * Prohibido usar fechas de nacimiento, nombres o “1234”.
 * Renovación obligatoria cada **90 días**.
-* Recomendado activar **doble autenticación (MFA)**.
+* Recomendado activar **doble autenticación ({{< g "mfa" "MFA" >}})**.
 
 #### 6.3 Medidas Organizativas
 
@@ -98,7 +100,7 @@ Elaborar un plan de gestión de riesgos para proteger la información confidenci
 
 #### 6.5 Formación del Personal
 
-* Sesión básica sobre ciberseguridad y RGPD.
+* Sesión básica sobre {{< g "ciberseguridad" "ciberseguridad" >}} y {{< g "rgpd" "RGPD" >}}.
 * Procedimiento de copias de seguridad.
 
 💰 **Coste total estimado:** 170 €
@@ -198,7 +200,7 @@ Analizar los riesgos técnicos y de negocio, proponiendo mejoras realistas en se
 
 ### 5. Conclusiones
 
-Los principales riesgos son **ransomware, fallos del RAID y accesos indebidos**.
+Los principales riesgos son **{{< g "ransomware" "ransomware" >}}, fallos del RAID y accesos indebidos**.
 El plan refuerza la seguridad, garantiza la continuidad del negocio y mejora el cumplimiento del RGPD e ISO 27001.
 
 ---

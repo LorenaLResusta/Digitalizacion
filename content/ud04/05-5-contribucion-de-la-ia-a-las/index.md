@@ -3,13 +3,13 @@ title = "5. Contribución de la IA a las Tecnologías Habilitadoras Digitales (T
 weight = 5
 +++
 
-La IA actúa como **capa cognitiva** sobre las Tecnologías Habilitadoras Digitales (THD): cloud, edge/fog/mist, IoT, ciberseguridad y plataformas de automatización. En esta sección se detalla cómo la IA potencia cada una de estas tecnologías, con ejemplos de aplicación, herramientas y recomendaciones para integrar capacidades inteligentes en infraestructuras heterogéneas.
+La IA actúa como **capa cognitiva** sobre las Tecnologías Habilitadoras Digitales ({{< g "thd" "THD" >}}): cloud, edge/fog/mist, {{< g "iot" "IoT" >}}, {{< g "ciberseguridad" "ciberseguridad" >}} y plataformas de automatización. En esta sección se detalla cómo la IA potencia cada una de estas tecnologías, con ejemplos de aplicación, herramientas y recomendaciones para integrar capacidades inteligentes en infraestructuras heterogéneas.
 
 ## 5.1 Papel de la IA en Cloud Computing
 
 En **cloud computing** la IA habilita entrenamiento a escala, despliegue gestionado y MLOps integrado. Los proveedores ofrecen servicios gestionados (AutoML, training clusters, inference endpoints) que reducen la fricción técnica y aceleran la puesta en producción. La IA también optimiza la infraestructura cloud: modelos que predicen demanda y gestionan auto‑scaling, o que programan uso de instancias spot para minimizar costes sin sacrificar disponibilidad.
 
-Plataformas como **AWS SageMaker**, **Google Vertex AI** y **Azure ML** incorporan herramientas para experimentación, tracking y despliegue; además, los servicios de observabilidad en la nube facilitan monitorizar latencia, throughput y drift. Recursos: [AWS ML](https://aws.amazon.com/machine-learning/) y [Vertex AI](https://cloud.google.com/vertex-ai).
+Plataformas como **AWS SageMaker**, **Google Vertex AI** y **Azure ML** incorporan herramientas para experimentación, tracking y despliegue; además, los servicios de observabilidad en la nube facilitan monitorizar {{< g "latencia" "latencia" >}}, throughput y drift. Recursos: [AWS ML](https://aws.amazon.com/machine-learning/) y [Vertex AI](https://cloud.google.com/vertex-ai).
 
 ### Ejemplos, casos, enlaces y tabla resumen — 5.1
 
@@ -25,7 +25,7 @@ Plataformas como **AWS SageMaker**, **Google Vertex AI** y **Azure ML** incorpor
 | Storage  | Artefactos      | Trazabilidad|
 
 - Ejemplo: **Google Workspace** permite **colaboración** en documentos y correo sin instalación local, ilustrando el **acceso ubicuo** y **autoservicio** en entornos remotos.
-- Caso real: **Netflix** utiliza **AWS** para **streaming global**, ajustando servidores con **elasticidad** según demanda, lo que optimizó su medición de servicios y escalabilidad.
+- Caso real: **Netflix** utiliza **AWS** para **streaming global**, ajustando servidores con **elasticidad** según demanda, lo que optimizó su medición de servicios y {{< g "escalabilidad" "escalabilidad" >}}.
 - Enlace: [Definición de nube - Microsoft](https://learn.microsoft.com/es-es/azure/cloud-concepts/what-is-cloud-computing) – Guía interactiva con diagramas que explican los modelos de servicio de forma visual y paso a paso.
 - Tabla comparativa rápida:
 
@@ -36,7 +36,7 @@ Plataformas como **AWS SageMaker**, **Google Vertex AI** y **Azure ML** incorpor
 | Acceso ubicuo          | Desde cualquier lugar          | Colaboración global    |
 | Modelos SaaS/PaaS/IaaS | Diferentes niveles de servicio | Flexibilidad operativa |
 
-**Resumen:** La **computación en la nube** se caracteriza por su **elasticidad**, **autoservicio** y **acceso ubicuo**, con modelos como **SaaS**, **PaaS** e **IaaS** que optimizan recursos y fomentan **innovación**, como se ve en casos como **Netflix** y **Google Workspace**, donde la virtualización y automatización reducen costes operativos drásticamente.
+**Resumen:** La **{{< g "nube" "computación en la nube" >}}** se caracteriza por su **elasticidad**, **autoservicio** y **acceso ubicuo**, con modelos como **{{< g "iaas" "SaaS" >}}**, **PaaS** e **IaaS** que optimizan recursos y fomentan **innovación**, como se ve en casos como **Netflix** y **Google Workspace**, donde la {{< g "virtualizacion" "virtualización" >}} y automatización reducen costes operativos drásticamente.
 
 ## 5.2 Papel de la IA en Edge, Fog y Mist
 
@@ -182,7 +182,7 @@ Ejemplo real: un procesador de siniestros automatiza la extracción de datos de 
 
 Integrar IA en THD implica retos técnicos y organizativos: interoperabilidad entre plataformas, seguridad y privacidad, latencia/consumo energético en edge, y gestión del ciclo de vida de modelos (MLOps). Además, hay que considerar aspectos regulatorios y de gobernanza sobre datos y decisiones automatizadas.
 
-Recomendaciones prácticas: comenzar con **pilotos hiperespecíficos** que demuestren ROI, diseñar arquitecturas híbridas cloud‑edge, aplicar optimizaciones de modelo por capa (edge vs cloud), implantar MLOps y políticas de gobernanza, y medir indicadores operativos (latencia, coste por inferencia) además de métricas ML clásicas.
+Recomendaciones prácticas: comenzar con **pilotos hiperespecíficos** que demuestren {{< g "roi" "ROI" >}}, diseñar arquitecturas híbridas cloud‑edge, aplicar optimizaciones de modelo por capa (edge vs cloud), implantar MLOps y políticas de gobernanza, y medir indicadores operativos (latencia, coste por inferencia) además de métricas ML clásicas.
 
 Recursos y lecturas: [NIST AI RMF](https://www.nist.gov/), guías de arquitectura híbrida de proveedores cloud y documentación sobre seguridad en edge. Ejemplo final: un integrador diseña una solución híbrida donde el edge realiza inferencia crítica, el fog agrega y filtra, y el cloud centraliza reentrenamiento y gobernanza, proporcionando latencia baja, resiliencia y trazabilidad.
 
@@ -221,3 +221,5 @@ Recursos y lecturas: [NIST AI RMF](https://www.nist.gov/), guías de arquitectur
 
 ---
 ---
+
+{{< practicaen "proyecto-lara/02-reto-ud04" >}}

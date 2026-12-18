@@ -3,7 +3,7 @@ title = "2. Tratamiento de la información"
 weight = 2
 +++
 
-El tratamiento de la información hace referencia a todas las operaciones y procesos que se realizan sobre los datos, ya sea de forma manual (papel, archivos físicos) o mediante sistemas automatizados (software, bases de datos, algoritmos de inteligencia artificial).
+El tratamiento de la información hace referencia a todas las operaciones y procesos que se realizan sobre los datos, ya sea de forma manual (papel, archivos físicos) o mediante sistemas automatizados (software, bases de datos, {{< g "algoritmo" "algoritmos" >}} de {{< g "ia" "inteligencia artificial" >}}).
 
 ## 2.1. Ciclo de vida de la información
 
@@ -37,14 +37,14 @@ La recopilación es el punto de entrada de los datos en el sistema. Puede hacers
 Ejemplos de la vida real:
 
 - Formularios web: al registrarse en una red social, se solicitan nombre, correo electrónico y fecha de nacimiento.
-- Sensores IoT: un reloj inteligente recopila ritmo cardíaco y pasos diarios.
+- Sensores {{< g "iot" "IoT" >}}: un reloj inteligente recopila ritmo cardíaco y pasos diarios.
 - Registros administrativos: en un hospital, el paciente entrega información médica al ingresar.
 
 Riesgo: si en esta fase no se aplican principios de minimización de datos, se puede recopilar más información de la necesaria, aumentando la exposición a brechas de seguridad.
 
-Desde una perspectiva académica y normativa, la fase de recopilación exige al responsable del tratamiento fundamentar la licitud del tratamiento en una base jurídica adecuada (consentimiento, ejecución de un contrato, interés legítimo ponderado, obligación legal, interés vital o misión de interés público), conforme al artículo 6 del RGPD. La obtención de datos debe alinearse con los principios de limitación de la finalidad y minimización, de manera que solo se recojan aquellos datos estrictamente necesarios para los objetivos declarados. La transparencia se materializa a través de cláusulas informativas claras, accesibles y específicas, que describan la identidad del responsable, las finalidades, las bases legales, los destinatarios y los derechos de los interesados. En contextos con categorías especiales de datos (salud, biométricos, origen racial, entre otros), el artículo 9 del RGPD impone salvaguardas reforzadas y bases habilitantes específicas. La ausencia de claridad en esta fase no solo incrementa el riesgo jurídico, sino que dificulta la confianza de los usuarios y compromete la calidad de los datos obtenidos.
+Desde una perspectiva académica y normativa, la fase de recopilación exige al responsable del tratamiento fundamentar la licitud del tratamiento en una base jurídica adecuada (consentimiento, ejecución de un contrato, interés legítimo ponderado, obligación legal, interés vital o misión de interés público), conforme al artículo 6 del {{< g "rgpd" "RGPD" >}}. La obtención de datos debe alinearse con los principios de limitación de la finalidad y minimización, de manera que solo se recojan aquellos datos estrictamente necesarios para los objetivos declarados. La transparencia se materializa a través de cláusulas informativas claras, accesibles y específicas, que describan la identidad del responsable, las finalidades, las bases legales, los destinatarios y los derechos de los interesados. En contextos con categorías especiales de datos (salud, biométricos, origen racial, entre otros), el artículo 9 del RGPD impone salvaguardas reforzadas y bases habilitantes específicas. La ausencia de claridad en esta fase no solo incrementa el riesgo jurídico, sino que dificulta la confianza de los usuarios y compromete la calidad de los datos obtenidos.
 
-Desde el punto de vista técnico, la recopilación puede realizarse mediante mecanismos activos (formularios, encuestas, apps) o pasivos (telemetría, cookies, SDK de terceros, captación por sensores IoT). La irrupción del edge computing permite preprocesar y filtrar datos en el dispositivo, reduciendo la exposición y el volumen transferido a la nube, lo que coadyuva al principio de minimización. Sin embargo, la heterogeneidad de fuentes genera retos de interoperabilidad y de normalización semántica que afectan a la integridad y a la comparabilidad de los conjuntos de datos. Es esencial incorporar controles de calidad (validaciones, detección de valores atípicos, verificación de consistencia) y evitar sesgos de selección que deriven en representaciones distorsionadas, especialmente cuando los datos alimentan modelos analíticos o de aprendizaje automático con impacto en decisiones sociales o económicas.
+Desde el punto de vista técnico, la recopilación puede realizarse mediante mecanismos activos (formularios, encuestas, apps) o pasivos (telemetría, cookies, SDK de terceros, captación por sensores IoT). La irrupción del {{< g "edge" "edge computing" >}} permite preprocesar y filtrar datos en el dispositivo, reduciendo la exposición y el volumen transferido a la nube, lo que coadyuva al principio de minimización. Sin embargo, la heterogeneidad de fuentes genera retos de interoperabilidad y de normalización semántica que afectan a la integridad y a la comparabilidad de los conjuntos de datos. Es esencial incorporar controles de calidad (validaciones, detección de valores atípicos, verificación de consistencia) y evitar {{< g "sesgo" "sesgos" >}} de selección que deriven en representaciones distorsionadas, especialmente cuando los datos alimentan modelos analíticos o de {{< g "ml" "aprendizaje automático" >}} con impacto en decisiones sociales o económicas.
 
 Conceptos clave: **recopilación**, **consentimiento**, **minimización de datos**, **licitud**.
 
@@ -71,9 +71,9 @@ _Opciones de almacenamiento y controles: cifrado y control de acceso._
 
 Una vez recopilados, los datos se conservan en distintos soportes: bases de datos relacionales, servidores en la nube, discos duros físicos o incluso archivos en papel.
 
-En el plano arquitectónico, el almacenamiento de la información abarca múltiples paradigmas: infraestructuras on-premises, nubes públicas/privadas e implementaciones híbridas. A nivel lógico conviven bases de datos relacionales, almacenes NoSQL (clave-valor, documentos, grafos), lagos de datos y almacenamiento de objetos. La elección del sustrato tecnológico condiciona propiedades de seguridad y rendimiento, así como el cumplimiento de requisitos no funcionales (consistencia, disponibilidad, particionamiento). Para preservar la confidencialidad en reposo, se recomienda cifrado nativo del medio con gestión de claves centralizada (KMS, HSM), segregación de entornos y aislamiento de tenants. La integridad se refuerza con sumas de verificación, firmas, control de versiones e inmutabilidad cuando proceda; la disponibilidad, con replicación geográfica y políticas de recuperación definidas.
+En el plano arquitectónico, el almacenamiento de la información abarca múltiples paradigmas: infraestructuras on-premises, {{< g "publica" "nubes públicas" >}}/privadas e implementaciones híbridas. A nivel lógico conviven bases de datos relacionales, almacenes NoSQL (clave-valor, documentos, grafos), lagos de datos y almacenamiento de objetos. La elección del sustrato tecnológico condiciona propiedades de seguridad y rendimiento, así como el cumplimiento de requisitos no funcionales (consistencia, disponibilidad, particionamiento). Para preservar la confidencialidad en reposo, se recomienda cifrado nativo del medio con gestión de claves centralizada (KMS, HSM), segregación de entornos y aislamiento de tenants. La integridad se refuerza con sumas de verificación, firmas, control de versiones e inmutabilidad cuando proceda; la disponibilidad, con replicación geográfica y políticas de recuperación definidas.
 
-Los controles de acceso constituyen la primera línea de defensa operativa: modelos RBAC/ABAC, separación de funciones, autenticación robusta y autorización granular por recurso y operación. La implementación de copias de seguridad, versionado y almacenamiento inmutable (WORM) mitiga los efectos de errores humanos y ataques como ransomware. Políticas de retención y borrado alineadas con requisitos legales evitan acumulaciones innecesarias. La confiabilidad del almacenamiento también depende de la higiene de configuración (principio de mínimo privilegio, desactivación de acceso público por defecto, endpoints privados) y del hardening del sistema operativo y del stack de almacenamiento. La monitorización continua de accesos y anomalías, junto con alarmas basadas en comportamiento, contribuye a una detección temprana de incidentes.
+Los controles de acceso constituyen la primera línea de defensa operativa: modelos RBAC/ABAC, separación de funciones, autenticación robusta y autorización granular por recurso y operación. La implementación de {{< g "backup" "copias de seguridad" >}}, versionado y almacenamiento inmutable (WORM) mitiga los efectos de errores humanos y ataques como {{< g "ransomware" "ransomware" >}}. Políticas de retención y borrado alineadas con requisitos legales evitan acumulaciones innecesarias. La confiabilidad del almacenamiento también depende de la higiene de configuración (principio de mínimo privilegio, desactivación de acceso público por defecto, endpoints privados) y del hardening del sistema operativo y del stack de almacenamiento. La monitorización continua de accesos y anomalías, junto con alarmas basadas en comportamiento, contribuye a una detección temprana de incidentes.
 
 Ejemplos:
 
@@ -231,7 +231,7 @@ Por capas, hablamos de red, identidad, dispositivos (endpoint), aplicaciones y d
 
 En el plano técnico, hay controles clave que conviene interiorizar:
 
-- Gestión de identidades y accesos (IAM) con autenticación multifactor resistente al phishing, revisión periódica de permisos y accesos “just‑in‑time”.
+- Gestión de identidades y accesos (IAM) con {{< g "mfa" "autenticación multifactor" >}} resistente al {{< g "phishing" "phishing" >}}, revisión periódica de permisos y accesos “just‑in‑time”.
 - Protección de equipos con EDR/XDR y listas blancas de ejecución (allowlisting) para limitar qué puede correr en los endpoints.
 - Monitorización con SIEM y orquestación/automatización (SOAR) para correlacionar eventos y ejecutar respuestas guiadas por playbooks.
 - Gestión de vulnerabilidades y parcheo continuo, apoyados en escaneos regulares y verificación de configuración (p. ej., CIS Benchmarks).
@@ -252,7 +252,7 @@ Tipos de controles:
 - Controles administrativos
   - Basados en políticas, normas y formación.
   - Ejemplos: políticas de contraseñas, formación en phishing, planes de respuesta a incidentes.
-  - Caso real: en 2020, un empleado de Twitter fue engañado (ingeniería social), lo que permitió a atacantes tomar el control de cuentas verificadas.
+  - Caso real: en 2020, un empleado de Twitter fue engañado ({{< g "ingsocial" "ingeniería social" >}}), lo que permitió a atacantes tomar el control de cuentas verificadas.
 
 Conceptos clave: **defensa en profundidad**, **controles físicos**, **controles técnicos**, **controles administrativos**, **formación**.
 

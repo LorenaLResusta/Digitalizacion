@@ -3,7 +3,7 @@ title = "9. Gestión del cambio"
 weight = 9
 +++
 
-La gestión del cambio es el conjunto de acciones para que la organización **adopte** el nuevo modo de trabajar. En transformación digital, el “producto final” no es la herramienta: es el **uso real**.
+La gestión del cambio es el conjunto de acciones para que la organización **adopte** el nuevo modo de trabajar. En {{< g "td" "transformación digital" >}}, el “producto final” no es la herramienta: es el **uso real**.
 
 ## ¿Qué suele fallar si no hay gestión del cambio?
 

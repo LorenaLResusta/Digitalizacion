@@ -1,0 +1,9 @@
+{{- /* Lista del glosario completo. Uso: {{< glosario >}} */ -}}
+{{- $l := slice -}}
+{{- range $k, $d := hugo.Data.glosario -}}{{ $l = $l | append (dict "t" $d.t "d" $d.d "s" $d.s) }}{{ end -}}
+<dl class="ad-glosario">
+{{- range sort $l "t" -}}
+{{- $p := site.GetPage (printf "/%s" .s) -}}
+<dt>{{ .t }}</dt><dd>{{ .d }}{{ with $p }} <a href="{{ .RelPermalink }}">Ver en la teoría · {{ .Title }} →</a>{{ end }}</dd>
+{{- end }}
+</dl>

@@ -3,8 +3,8 @@ title = "4. Mercados generados por las THD"
 weight = 4
 +++
 
-Las THD no solo transforman industrias existentes sino que  también crean mercados enteramente nuevos. Plataformas de datos, servicios gestionados, ciberseguridad OT, edge computing y gemelos digitales constituyen categorías con ofertas y cadenas de valor propias. 
-La nube impulsa modelos de suscripción y consumo elástico; la IA habilita productos inteligentes y servicios cognitivos; IoT y 5G crean demanda de dispositivos, conectividad y plataformas. Estos mercados se estructuran en capas: hardware, conectividad, plataforma, aplicaciones y servicios profesionales, con actores especializados y consorcios que garantizan interoperabilidad. La regulación (datos, IA, ciber, sostenibilidad) genera necesidades de cumplimiento y auditoría técnica. Además, surgen ecosistemas regionales y verticales que combinan estándares, marketplaces y catálogos de soluciones. La diferenciación se apoya en seguridad, latencia, confianza en datos y capacidad de integración con sistemas legados.
+Las {{< g "thd" "THD" >}} no solo transforman industrias existentes sino que  también crean mercados enteramente nuevos. Plataformas de datos, servicios gestionados, {{< g "ciberseguridad" "ciberseguridad" >}} {{< g "itot" "OT" >}}, {{< g "edge" "edge computing" >}} y {{< g "gemelo" "gemelos digitales" >}} constituyen categorías con ofertas y cadenas de valor propias. 
+La nube impulsa modelos de suscripción y consumo elástico; la IA habilita productos inteligentes y servicios cognitivos; {{< g "iot" "IoT" >}} y 5G crean demanda de dispositivos, conectividad y plataformas. Estos mercados se estructuran en capas: hardware, conectividad, plataforma, aplicaciones y servicios profesionales, con actores especializados y consorcios que garantizan interoperabilidad. La regulación (datos, IA, ciber, sostenibilidad) genera necesidades de cumplimiento y auditoría técnica. Además, surgen ecosistemas regionales y verticales que combinan estándares, marketplaces y catálogos de soluciones. La diferenciación se apoya en seguridad, {{< g "latencia" "latencia" >}}, confianza en datos y capacidad de integración con sistemas legados.
 
 ## 4.1 IoT
 El IoT impulsa tres ámbitos clave con efectos directos en eficiencia, sostenibilidad y calidad de vida:
@@ -50,11 +50,11 @@ La IA se consolida como capa transversal que automatiza decisiones, mejora efici
     - Orquestación con agentes, handoff a humano y multilingüismo.
     - Valor y retos: reducción de AHT y mayor tasa de contención; necesidad de guardrails, veracidad, auditoría de prompts y protección de IP.
 
-IA responsable y operaciones: gobernanza del dato y del modelo, explicabilidad, observabilidad y seguridad de extremo a extremo. Modelos de negocio: SaaS, consumo por uso y acuerdos por resultados (SLA).
+IA responsable y operaciones: gobernanza del dato y del modelo, explicabilidad, observabilidad y seguridad de extremo a extremo. Modelos de negocio: {{< g "iaas" "SaaS" >}}, consumo por uso y acuerdos por resultados (SLA).
 
 ## 4.3 Big Data y Analítica
 
-Big Data y analítica convierten datos heterogéneos en decisiones en tiempo casi real, habilitando eficiencia operativa, nuevos ingresos y cumplimiento.
+{{< g "bigdata" "Big Data" >}} y analítica convierten datos heterogéneos en decisiones en tiempo casi real, habilitando eficiencia operativa, nuevos ingresos y cumplimiento.
 Tres ámbitos concentran adopción y valor inmediato:
 
 - Análisis de datos empresariales
@@ -101,10 +101,10 @@ Blockchain se consolida como infraestructura para transacciones confiables y dat
     - Auditoría y cumplimiento embebidos en el código; menor fricción operativa y menos disputas.
     - Buenas prácticas: verificación formal, gestión de claves e identidades, oráculos confiables y escalado (L2/rollups) para rendimiento.
 
-Usando blockchain las organizaciones mejoran eficiencia, visibilidad y resiliencia, habilitando modelos de negocio más ágiles y sostenibles.
+Usando {{< g "blockchain" "blockchain" >}} las organizaciones mejoran eficiencia, visibilidad y resiliencia, habilitando modelos de negocio más ágiles y sostenibles.
 
 ## 4.5 Computación en la Nube
-La computación en la nube ofrece recursos para almacenar datos, ejecutar aplicaciones y desplegar infraestructura con rapidez, seguridad y costes previsibles. En el contexto industrial tres pilares destacan por su impacto inmediato: servicios de almacenamiento, SaaS e IaaS.
+La {{< g "nube" "computación en la nube" >}} ofrece recursos para almacenar datos, ejecutar aplicaciones y desplegar infraestructura con rapidez, seguridad y costes previsibles. En el contexto industrial tres pilares destacan por su impacto inmediato: servicios de almacenamiento, SaaS e IaaS.
 
 - Servicios de almacenamiento en la nube
     - Modelos: objeto (repositorios de datos, data lakes, copias de seguridad), bloque (discos para VM y bases de datos) y archivo/NAS (NFS/SMB para trabajo colaborativo y DCC).
@@ -141,7 +141,7 @@ RA y RV se consolidan en entretenimiento y medicina virtual, habilitando experie
 
 ## 4.7 Impresión 3D
 
-La impresión 3D se consolida como herramienta transversal que acelera iteraciones, reduce plazos y habilita personalización. Su impacto es especialmente alto en ingeniería y diseño industrial y en el sector médico, donde conecta el diseño digital con la fabricación de piezas funcionales y a medida.
+La {{< g "impresion3d" "impresión 3D" >}} se consolida como herramienta transversal que acelera iteraciones, reduce plazos y habilita personalización. Su impacto es especialmente alto en ingeniería y diseño industrial y en el sector médico, donde conecta el diseño digital con la fabricación de piezas funcionales y a medida.
 
 - Ingeniería y diseño industrial
     - Prototipado y validación: maquetas funcionales y ergonómicas, pruebas de ensamblaje y versiones de ingeniería en horas.

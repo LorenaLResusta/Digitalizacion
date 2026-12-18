@@ -7,11 +7,11 @@ weight = 1
 
 El término **Big Data** hace referencia a conjuntos de datos tan grandes y complejos (volumen) que las herramientas de software de procesamiento de datos tradicionales no pueden capturarlos, gestionarlos ni procesarlos en un tiempo razonable.
 
-En el contexto de las Tecnologías Habilitadoras Digitales (THD), el Big Data actúa como un catalizador que permite procesar ingentes cantidades de información para identificar patrones, tendencias y relaciones ocultas que serían indetectables manualmente.
+En el contexto de las Tecnologías Habilitadoras Digitales ({{< g "thd" "THD" >}}), el Big Data actúa como un catalizador que permite procesar ingentes cantidades de información para identificar patrones, tendencias y relaciones ocultas que serían indetectables manualmente.
 
 - **Definición:** conjuntos de datos tan extensos y complejos que requieren tecnologías y métodos de procesamiento avanzados, ya que las herramientas convencionales no pueden gestionarlos en un tiempo razonable.
 - **Cambio de paradigma:** los datos se generan constantemente (transacciones, sensores, redes, navegación web). Big Data aporta infraestructura y técnicas para convertir ese flujo en información útil.
-- **Habilitador de otras tecnologías:** sin grandes volúmenes de datos, tecnologías como la **Inteligencia Artificial** no podrían entrenar ni mejorar modelos de aprendizaje automático.
+- **Habilitador de otras tecnologías:** sin grandes volúmenes de datos, tecnologías como la **Inteligencia Artificial** no podrían entrenar ni mejorar modelos de {{< g "ml" "aprendizaje automático" >}}.
 
 ## 1.2. Diferencia entre dato e información
 

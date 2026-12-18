@@ -8,7 +8,7 @@ Para empezar, conviene separar dos ideas que suelen confundirse:
 - **Digitalización**: convertir procesos o soportes analógicos en digitales (p. ej., pasar formularios en papel a formularios web).
 - **Transformación digital**: cambiar **cómo trabaja la organización** aprovechando lo digital (procesos, cultura, datos, roles, métricas), no solo “poner tecnología”.
 
-Un proyecto de transformación digital, por tanto, no se reduce a comprar herramientas. Implica **rediseñar**: cómo se decide, cómo se mide, cómo se atiende al cliente, cómo se ejecutan operaciones y cómo se aprende.
+Un proyecto de {{< g "td" "transformación digital" >}}, por tanto, no se reduce a comprar herramientas. Implica **rediseñar**: cómo se decide, cómo se mide, cómo se atiende al cliente, cómo se ejecutan operaciones y cómo se aprende.
 
 > **Ejemplo:** digitalizar es “poner el trámite en una web”. Transformar es “eliminar pasos inútiles, reducir errores y dar trazabilidad”, y comprobarlo con métricas.
 

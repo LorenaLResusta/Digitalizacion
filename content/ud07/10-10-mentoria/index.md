@@ -3,7 +3,7 @@ title = "10. Mentoría"
 weight = 10
 +++
 
-La mentoría en un proyecto de transformación digital consiste en acompañar a personas y equipos para que desarrollen competencias, resuelvan bloqueos y consoliden buenas prácticas.
+La mentoría en un proyecto de {{< g "td" "transformación digital" >}} consiste en acompañar a personas y equipos para que desarrollen competencias, resuelvan bloqueos y consoliden buenas prácticas.
 
 No es “hacer el trabajo por otros”, sino facilitar aprendizaje y autonomía.
 
@@ -55,6 +55,6 @@ Volver al índice
 
 - Un proyecto de transformación digital se centra en **cambiar resultados**, no solo digitalizar.
 - Los **objetivos** y el **valor** guían qué se hace y cómo se mide.
-- OKR ayuda a convertir intención en métricas verificables.
+- {{< g "okr" "OKR" >}} ayuda a convertir intención en métricas verificables.
 - La gestión de proyectos, riesgos, responsabilidades y cambio determina el éxito.
 - La mentoría hace que el cambio sea sostenible en el tiempo.

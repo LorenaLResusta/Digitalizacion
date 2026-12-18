@@ -9,11 +9,11 @@ La tecnología digital es el conjunto de hardware, software, datos y redes que r
 
 ## 2.1 Impacto en la estructura organizativa
 
-La adopción de nuevas tecnologías modifica roles, jerarquías, flujos de decisión y mecanismos de coordinación. La magnitud del impacto depende del alcance, la criticidad de los procesos afectados, el grado de integración IT/OT y la necesidad de nuevos modelos de gobierno y competencias.
+La adopción de nuevas tecnologías modifica roles, jerarquías, flujos de decisión y mecanismos de coordinación. La magnitud del impacto depende del alcance, la criticidad de los procesos afectados, el grado de integración IT/{{< g "itot" "OT" >}} y la necesidad de nuevos modelos de gobierno y competencias.
 
 **Cuando el impacto es bajo**: las intervenciones son puntuales y se limitan a tareas específicas sin alterar los flujos de decisión ni la estructura; suelen ser automatizaciones locales o pilotos acotados sin efecto transversal que las funciones actuales pueden absorber con una breve formación, manteniéndose la gobernanza y los comités sin cambios. Ejemplos típicos incluyen la digitalización de formularios, la implantación de paneles de equipo o un bot de RPA en contabilidad sin rediseñar el proceso Procure-to-Pay.
 
-**Cuando el impacto es alto**: se ven afectados procesos núcleo de la cadena de valor de extremo a extremo y se transforma el modelo operativo, pasando de silos funcionales a equipos orientados a producto/proceso, células ágiles o centros de excelencia; se reasignan autoridad y KPIs con decisiones basadas en datos y gobierno corporativo del dato; y suele requerir crear o eliminar áreas y roles (CDO/Oficina de Datos, Product Owners, equipos de Data/ML/DevOps/Plataforma, ciberseguridad OT, ingeniería de datos, etc.). Ejemplos típicos incluyen la implantación de un modelo de gobierno del dato a nivel corporativo con plataformas de datos compartidas y la convergencia IT/OT para trazabilidad y control en tiempo real.
+**Cuando el impacto es alto**: se ven afectados procesos núcleo de la cadena de valor de extremo a extremo y se transforma el modelo operativo, pasando de silos funcionales a equipos orientados a producto/proceso, células ágiles o centros de excelencia; se reasignan autoridad y KPIs con decisiones basadas en datos y gobierno corporativo del dato; y suele requerir crear o eliminar áreas y roles (CDO/Oficina de Datos, Product Owners, equipos de Data/ML/DevOps/Plataforma, {{< g "ciberseguridad" "ciberseguridad" >}} OT, ingeniería de datos, etc.). Ejemplos típicos incluyen la implantación de un modelo de gobierno del dato a nivel corporativo con plataformas de datos compartidas y la convergencia IT/OT para trazabilidad y control en tiempo real.
 
 ## 2.2 Transformación de procesos y operaciones
 
@@ -31,11 +31,11 @@ La adopción tecnológica solo prospera si va acompañada por un cambio cultural
 
 ## 2.4 Relación con los clientes y el mercado
 
-La digitalización y la transformación digital han cambiado radicalmente la forma en que las empresas interactúan con sus clientes y abordan el mercado. Estas tecnologías permiten una mayor personalización, comunicación en tiempo real y acceso a nuevos canales de distribución.
+La digitalización y la {{< g "td" "transformación digital" >}} han cambiado radicalmente la forma en que las empresas interactúan con sus clientes y abordan el mercado. Estas tecnologías permiten una mayor personalización, comunicación en tiempo real y acceso a nuevos canales de distribución.
 
 ### Personalización y experiencia del cliente
 
-La digitalización facilita la recopilación y análisis de datos sobre los clientes, lo que permite a las empresas ofrecer productos y servicios personalizados. Esto mejora la experiencia del cliente y fortalece la relación con la marca. Ejemplo: Uso de herramientas de CRM para segmentar clientes y enviar ofertas personalizadas basadas en su historial de compras.
+La digitalización facilita la recopilación y {{< g "analytics" "análisis de datos" >}} sobre los clientes, lo que permite a las empresas ofrecer productos y servicios personalizados. Esto mejora la experiencia del cliente y fortalece la relación con la marca. Ejemplo: Uso de herramientas de CRM para segmentar clientes y enviar ofertas personalizadas basadas en su historial de compras.
 
 En resumen, la digitalización transforma la relación con los clientes y el mercado, permitiendo a las empresas ser más ágiles, personalizadas y competitivas.
 

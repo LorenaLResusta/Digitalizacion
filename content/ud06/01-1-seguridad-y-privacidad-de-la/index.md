@@ -24,10 +24,10 @@ La llamada “sociedad de la información” se caracteriza por una creciente in
 
 Sin embargo, este desarrollo acarrea también una exposición creciente a riesgos y amenazas. La ciberseguridad y la privacidad se sitúan en el centro del debate académico, empresarial y político por varias razones:
 
-- Incremento de amenazas externas e internas: ataques de ransomware, robo de identidad, filtraciones de datos, fraudes financieros, ataques de denegación de servicio (DDoS).
-- Cibercrimen organizado: grupos con alta capacidad técnica y motivación económica operan a nivel internacional, comercializando datos robados en la “dark web” y desarrollando malware sofisticado.
+- Incremento de amenazas externas e internas: ataques de {{< g "ransomware" "ransomware" >}}, robo de identidad, filtraciones de datos, fraudes financieros, ataques de denegación de servicio (DDoS).
+- Cibercrimen organizado: grupos con alta capacidad técnica y motivación económica operan a nivel internacional, comercializando datos robados en la “dark web” y desarrollando {{< g "malware" "malware" >}} sofisticado.
 - Geopolítica del ciberespacio: los Estados utilizan herramientas de ciberespionaje y ciberdefensa como instrumentos estratégicos, lo que añade complejidad al panorama de la seguridad.
-- Expansión del IoT (Internet of Things): miles de millones de dispositivos conectados (cámaras, sensores, wearables) generan datos continuamente, ampliando la superficie de ataque.
+- Expansión del {{< g "iot" "IoT" >}} (Internet of Things): miles de millones de dispositivos conectados (cámaras, sensores, wearables) generan datos continuamente, ampliando la superficie de ataque.
 
 En este contexto, la seguridad y la privacidad de la información constituyen pilares esenciales para:
 
@@ -38,7 +38,7 @@ En este contexto, la seguridad y la privacidad de la información constituyen pi
 
 Conceptos clave: **seguridad de la información**, **privacidad**, **cibercrimen organizado**, **IoT**, **RGPD**, **continuidad operativa**.
 
-Caso real: durante la pandemia, varios hospitales sufrieron ataques de ransomware que interrumpieron servicios críticos; los centros con planes de continuidad y copias de seguridad robustas pudieron recuperarse rápidamente, mientras que otros vieron afectada su capacidad asistencial.
+Caso real: durante la pandemia, varios hospitales sufrieron ataques de ransomware que interrumpieron servicios críticos; los centros con planes de continuidad y {{< g "backup" "copias de seguridad" >}} robustas pudieron recuperarse rápidamente, mientras que otros vieron afectada su capacidad asistencial.
 
 ## 1.2. La seguridad de la información
 
@@ -76,7 +76,7 @@ sequenceDiagram
   Note right of U: Acceso solo si permisos válidos
 ```
 
-_Flujo de acceso confidencial con MFA, gestión de claves y cifrado._
+_Flujo de acceso confidencial con {{< g "mfa" "MFA" >}}, gestión de claves y {{< g "cifrado" "cifrado" >}}._
 
 - Garantiza que los datos solo puedan ser accedidos por personas o sistemas autorizados. La confidencialidad se logra mediante:
 - Cifrado de la información (AES, RSA).
@@ -269,7 +269,7 @@ Por todo ello, la privacidad de la información no es solo un requisito legal, s
 
 Conceptos clave: **redes sociales**, **apps móviles**, **e-commerce**, **IoT**, **discriminación algorítmica**.
 
-Caso real: datos de actividad física de wearables compartidos con aseguradoras se usaron para ajustar primas, generando debate sobre sesgos y consentimiento explícito.
+Caso real: datos de actividad física de wearables compartidos con aseguradoras se usaron para ajustar primas, generando debate sobre {{< g "sesgo" "sesgos" >}} y consentimiento explícito.
 
 ### Tabla comparativa — Sección 1
 

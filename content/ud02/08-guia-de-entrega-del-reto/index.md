@@ -3,11 +3,13 @@ title = "Guía de entrega del reto"
 weight = 8
 +++
 
-Objetivo: Entregar evidencia de aprendizaje aplicando tecnologías habilitadoras digitales al reto LARA con enfoque práctico y medible.
+{{< repasa "ud02/01-1-tecnologias-habilitadoras-digitales" "ud02/02-2-las-thd-en-el-desarrollo-de-productos" "ud02/04-4-mercados-generados-por-las-thd" "ud02/05-5-thd-emergentes" >}}
+
+Objetivo: Entregar evidencia de aprendizaje aplicando {{< g "thd" "tecnologías habilitadoras digitales" >}} al reto LARA con enfoque práctico y medible.
 
 **Pasos mínimos:**
 
-- Selecciona 1–2 tecnologías habilitadoras (ejemplos: IA generativa, IoT, RPA, Blockchain, Realidad Extendida, Gemelo Digital, Edge, 5G) aplicables a tu caso.
+- Selecciona 1–2 tecnologías habilitadoras (ejemplos: IA generativa, {{< g "iot" "IoT" >}}, RPA, Blockchain, Realidad Extendida, Gemelo Digital, Edge, {{< g "5g" "5G" >}}) aplicables a tu caso.
 - Define el caso de uso: qué problema resuelve, para quién (usuario/cliente) y por qué ahora.
 - Diseña la solución a alto nivel: componentes, datos involucrados, flujos básicos (un diagrama simple es suficiente).
 - Identifica riesgos, costes aproximados y consideraciones éticas/legales relevantes.
