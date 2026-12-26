@@ -212,6 +212,9 @@ Conceptos clave: **prevención de fugas**, **cumplimiento RGPD**, **retención y
 
 Caso real: una cadena minorista fue multada tras vender TPVs con datos de clientes; la posterior implantación de borrado certificado evitó recurrencias.
 
+> [!warning]
+> **Error típico:** creer que sincronizar es tener copia. Si borras un fichero en el portátil, la nube también lo borra. Una copia de verdad permite volver a ayer.
+
 ### Tabla comparativa — Sección 3
 
 | Tipo de copia | Qué guarda | Ventajas | Desventajas | Uso típico |

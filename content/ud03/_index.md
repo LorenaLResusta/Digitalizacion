@@ -15,6 +15,9 @@ weight = 3
 - Edge, Fog y Mist Computing; arquitecturas distribuidas.
 - Almacenamiento cloud, seguridad, copias de seguridad y alta disponibilidad.
 
+> [!tip]
+> **Ponte a prueba.** Cuando termines la unidad, intenta ganar la medalla en el [juego]({{% relref "/ud03/ud03-juego" %}}): quiz, parejas y caza de errores.
+
 ## Apartados de la unidad
 
 {{% pages display="tree" %}}

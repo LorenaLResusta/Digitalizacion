@@ -97,3 +97,6 @@ Por ejemplo, la implementación de tecnologías como sensores, drones o análisi
 Este modelo es el que, acompañado de la digitalización, realmente constituye una verdadera transformación digital. Se centra en cambiar la mentalidad, la cultura y la forma en que las personas que conforman la organización trabajan para adaptarse al entorno digital. Implica la capacitación, colaboración y creación de una cultura abierta a la innovación.
 
 Un ejemplo de este modelo sería la implementación de programas de capacitación para desarrollar las habilidades digitales de los empleados en tecnologías que pudieran incorporarse a corto plazo en su trabajo.
+
+> [!tip]
+> **¿Digitalizar o transformar?** Pregúntate si el trabajo se hace de otra manera. Pasar un formulario de papel a PDF es digitalizar. Que el cliente lo rellene en el móvil y el pedido salga solo es transformar.

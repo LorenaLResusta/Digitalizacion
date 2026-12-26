@@ -69,6 +69,9 @@ _Mapa mental general de la unidad (Mermaid) para una visión rápida de los bloq
 
 ---
 
+> [!tip]
+> **Ponte a prueba.** Cuando termines la unidad, intenta ganar la medalla en el [juego]({{% relref "/ud06/ud06-juego" %}}): quiz, parejas y caza de errores.
+
 ## Apartados de la unidad
 
 {{% pages display="tree" %}}

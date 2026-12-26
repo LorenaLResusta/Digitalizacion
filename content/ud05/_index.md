@@ -15,6 +15,9 @@ weight = 5
 - Relación entre Big Data, Machine Learning e IA.
 - Almacenamiento, procesamiento y aplicaciones empresariales.
 
+> [!tip]
+> **Ponte a prueba.** Cuando termines la unidad, intenta ganar la medalla en el [juego]({{% relref "/ud05/ud05-juego" %}}): quiz, parejas y caza de errores.
+
 ## Apartados de la unidad
 
 {{% pages display="tree" %}}

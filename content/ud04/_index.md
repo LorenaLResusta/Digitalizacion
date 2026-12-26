@@ -36,6 +36,9 @@ weight = 4
 
 ---
 
+> [!tip]
+> **Ponte a prueba.** Cuando termines la unidad, intenta ganar la medalla en el [juego]({{% relref "/ud04/ud04-juego" %}}): quiz, parejas y caza de errores.
+
 ## Apartados de la unidad
 
 {{% pages display="tree" %}}

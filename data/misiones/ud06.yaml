@@ -1,0 +1,47 @@
+quiz:
+- q: "Un ransomware cifra los ficheros y nadie puede trabajar. ¿Qué pilar falla primero?"
+  o: ["Disponibilidad", "Confidencialidad", "Integridad", "Ninguno"]
+  e: "Si además los roban, también falla la confidencialidad."
+  ref: "01-1-seguridad-y-privacidad-de-la#"
+- q: "¿En qué se diferencian seguridad y privacidad?"
+  o: ["La seguridad protege la información y la privacidad, los derechos de las personas", "Son lo mismo", "La privacidad es solo para famosos", "La seguridad es solo para empresas"]
+  e: "Una empresa puede guardar muy bien unos datos que no debería tener."
+  ref: "01-1-seguridad-y-privacidad-de-la#"
+- q: "Vas a regalar un portátil con datos de clientes. ¿Qué haces?"
+  o: ["Un borrado seguro del disco", "Vaciar la papelera", "Cambiar el nombre del usuario", "Quitar la batería"]
+  e: "Al vaciar la papelera los datos siguen en el disco y se pueden recuperar."
+  ref: "03-3-almacenamiento-de-la-informacion#"
+- q: "Te llega un SMS: «Tu paquete está retenido, paga 1,99 €». ¿Qué es?"
+  o: ["Smishing, phishing por SMS", "Un aviso normal", "Un ransomware", "Una copia de seguridad"]
+  e: "La prisa y un pago pequeño son el anzuelo. Entra tú en la web oficial."
+  ref: "04-4-principales-amenazas-a-la-informacion#"
+- q: "¿Qué clave resiste mejor?"
+  o: ["`tortuga-lampara-viento-queso`", "`P@ssw0rd`", "`Maria2006`", "`qwerty123`"]
+  e: "La longitud cuenta más que los símbolos. Y no la repitas en otros sitios."
+  ref: "05-5-contrasenas-y-autenticacion#"
+- q: "¿Cuáles son dos factores distintos?"
+  o: ["Una contraseña y un código del móvil", "Dos contraseñas", "Un PIN y una pregunta secreta", "El usuario y la contraseña"]
+  e: "Uno es algo que sabes y el otro, algo que tienes."
+  ref: "05-5-contrasenas-y-autenticacion#"
+- q: "Encuentras un USB en el aparcamiento de la empresa. ¿Qué haces?"
+  o: ["Entregarlo a informática sin conectarlo", "Conectarlo para ver de quién es", "Conectarlo en el equipo de otra persona", "Guardarlo por si hace falta"]
+  e: "Es una trampa clásica para instalar programas maliciosos."
+  ref: "04-4-principales-amenazas-a-la-informacion#"
+parejas:
+- ["Confidencialidad", "Solo lo ve quien debe"]
+- ["Integridad", "Nadie lo ha cambiado sin permiso"]
+- ["Copia incremental", "Lo cambiado desde la última copia"]
+- ["Copia diferencial", "Lo cambiado desde la última completa"]
+- ["Troyano", "Programa malicioso que parece útil"]
+- ["Keylogger", "Registra lo que tecleas"]
+caza:
+  titulo: "Normas de seguridad de una oficina, con tres errores"
+  lineas:
+  - ["1. Bloquear la pantalla al levantarse de la mesa."]
+  - ["2. Cada persona usa su propia cuenta."]
+  - ["3. La contraseña del wifi se apunta en la pizarra de la entrada.", "La ve cualquier visita. Las visitas tienen una red aparte."]
+  - ["4. Gestor de contraseñas y segundo factor para todos."]
+  - ["5. Las actualizaciones se posponen para no molestar.", "Corrigen fallos conocidos: hay que instalarlas pronto."]
+  - ["6. Copia 3-2-1, y una prueba de restauración cada trimestre."]
+  - ["7. Quien pica en un phishing recibe una sanción.", "Por miedo nadie avisaría. Hay que premiar el aviso rápido."]
+  - ["8. Los papeles con datos personales se destruyen."]

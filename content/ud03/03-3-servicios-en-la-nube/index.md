@@ -211,6 +211,9 @@ pasos:
 - ¿Procesos intermitentes / event-driven? → FaaS.
 - ¿Necesito portabilidad multi proveedor? → Minimizar dependencias PaaS propietarias.
 
+> [!tip]
+> **La pizza de la nube.** Hacerla en casa es tener tu servidor. Comprar la masa es IaaS. Pedirla a domicilio es PaaS. Ir a la pizzería es SaaS. Cuanto más hace el proveedor, menos decides tú.
+
 ## Autoevaluación (Capítulo 3)
 
 - Diferencia productiva clave entre PaaS e IaaS.

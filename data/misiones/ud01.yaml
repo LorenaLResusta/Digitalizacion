@@ -1,0 +1,46 @@
+quiz:
+- q: "Una tienda escanea sus facturas y sigue trabajando igual. ¿Qué ha hecho?"
+  o: ["Digitalizar un documento, no transformarse", "Una transformación digital", "Integrar IT y OT", "Crear un modelo de negocio"]
+  e: "La transformación cambia la forma de trabajar, no solo el formato."
+  ref: "01-1-digitalizacion-y-transformacion#"
+- q: "¿Qué debería ir primero en un plan de digitalización?"
+  o: ["Conocer la situación actual y fijar objetivos", "Comprar equipos", "Contratar una nube", "Abrir redes sociales"]
+  e: "Sin saber de dónde partes no puedes elegir bien la tecnología."
+  ref: "01-1-digitalizacion-y-transformacion#"
+- q: "El robot que suelda en una fábrica, ¿a qué entorno pertenece?"
+  o: ["OT, tecnología de operación", "IT, tecnología de la información", "Recursos humanos", "Marketing"]
+  e: "OT controla máquinas y procesos físicos."
+  ref: "03-3-entornos-it-y-ot#"
+- q: "¿Qué es prioritario en un entorno OT?"
+  o: ["Que el proceso no se pare y sea seguro", "Que el diseño sea bonito", "Cambiar los equipos cada año", "Guardar correos"]
+  e: "En IT suele mandar la confidencialidad de los datos. En OT, la disponibilidad."
+  ref: "03-3-entornos-it-y-ot#"
+- q: "¿Qué se gana al conectar la planta con los sistemas de gestión?"
+  o: ["Decidir con datos reales de producción", "Que no haga falta personal", "Menos seguridad", "Que las máquinas no se averíen"]
+  e: "Por ejemplo, comprar material cuando la máquina indica que se acaba."
+  ref: "03-3-entornos-it-y-ot#"
+- q: "Una empresa compra un programa nuevo y nadie lo usa. ¿Qué ha fallado casi siempre?"
+  o: ["La formación y la implicación de las personas", "El color del programa", "La velocidad de Internet", "El tamaño de la pantalla"]
+  e: "La cultura de la empresa cambia más despacio que la tecnología."
+  ref: "02-2-implantacion-de-la-tecnologia-en-la#"
+- q: "¿Cuál es un ejemplo de digitalización en negocio?"
+  o: ["Un CRM para seguir a los clientes", "Un sensor de vibración en un motor", "Un brazo robótico", "Un autómata programable"]
+  e: "Los otros tres son de planta."
+  ref: "04-4-tecnologias-de-digitalizacion-en#"
+parejas:
+- ["IT", "Gestiona información"]
+- ["OT", "Controla máquinas"]
+- ["ERP", "Programa de gestión de la empresa"]
+- ["CRM", "Gestión de la relación con clientes"]
+- ["SCADA", "Supervisa un proceso industrial"]
+- ["PLC", "Autómata que gobierna una máquina"]
+caza:
+  titulo: "Plan de digitalización de una panadería, con tres errores"
+  lineas:
+  - ["1. Hablar con el personal y ver cómo se trabaja hoy."]
+  - ["2. Objetivo: reducir un 20 % el pan que se tira en seis meses."]
+  - ["3. Comprar primero las tabletas y decidir después para qué.", "La tecnología se elige según el objetivo, no al revés."]
+  - ["4. Registrar las ventas por hora y producto."]
+  - ["5. Conectar el horno a Internet con la contraseña de fábrica.", "Al unir IT y OT hay que proteger las máquinas: clave propia y red separada."]
+  - ["6. Formar a todo el equipo, también al turno de noche."]
+  - ["7. Dar el plan por acabado el día de la instalación.", "Falta medir si se ha cumplido el objetivo y corregir."]

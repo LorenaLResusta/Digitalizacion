@@ -44,6 +44,9 @@ Una fórmula simple:
 
 **Caso real (simplificado):** una empresa fijó el objetivo “mejorar ventas online”. Sin KR, cada equipo interpretó algo distinto. Con OKR (conversion rate, abandono de carrito, tiempo de carga), el trabajo se coordinó y se detectó que el mayor impacto estaba en rendimiento web, no en campañas.
 
+> [!tip]
+> **¿Es un resultado clave o una tarea?** Si lo puedes tachar aunque nada haya mejorado, es una tarea. «Hacer un curso» se tacha. «Que 20 personas usen el programa cada semana» se consigue.
+
 ## Autoevaluación
 
 1. ¿Cuál es la diferencia entre **Objective** y **Key Result**?

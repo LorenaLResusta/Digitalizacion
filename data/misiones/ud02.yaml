@@ -1,0 +1,46 @@
+quiz:
+- q: "¿Qué hace que una tecnología sea «habilitadora»?"
+  o: ["Permite crear productos y procesos nuevos en muchos sectores", "Es gratis", "La usa solo la informática", "Lleva pantalla"]
+  e: "IA, IoT o impresión 3D son ejemplos."
+  ref: "01-1-tecnologias-habilitadoras-digitales#"
+- q: "Pagas por hora de uso de una lavadora industrial y el fabricante la mantiene. ¿Qué modelo es?"
+  o: ["Producto como servicio", "Economía lineal", "Venta a plazos", "Simbiosis industrial"]
+  e: "Al fabricante le interesa que dure, porque sigue siendo suya."
+  ref: "03-3-las-thd-y-la-economia-sostenible#"
+- q: "El calor que le sobra a una fábrica calienta un invernadero vecino. ¿Qué es?"
+  o: ["Simbiosis industrial", "Producción JIT", "Realidad virtual", "Blockchain"]
+  e: "El residuo de una empresa es el recurso de otra."
+  ref: "03-3-las-thd-y-la-economia-sostenible#"
+- q: "¿Qué aporta blockchain a una cadena de alimentos?"
+  o: ["Un registro compartido que no se puede cambiar sin que se note", "Que los alimentos no caduquen", "Más velocidad de reparto", "Fotos de mejor calidad"]
+  e: "No garantiza que el dato introducido fuera cierto, solo que no se ha cambiado después."
+  ref: "04-4-mercados-generados-por-las-thd#"
+- q: "¿Qué diferencia hay entre realidad aumentada y virtual?"
+  o: ["La aumentada añade información al mundo real y la virtual lo sustituye", "Ninguna", "La virtual solo funciona en el móvil", "La aumentada no usa cámara"]
+  e: "Un técnico que ve instrucciones sobre la máquina usa la aumentada."
+  ref: "04-4-mercados-generados-por-las-thd#"
+- q: "¿Qué mejora del 5G permite controlar máquinas a distancia?"
+  o: ["La baja latencia", "El color de la antena", "El precio del móvil", "El tamaño de los datos"]
+  e: "La latencia es lo que tarda en llegar la respuesta."
+  ref: "04-4-mercados-generados-por-las-thd#"
+- q: "¿Qué busca el ecodiseño?"
+  o: ["Reducir el impacto de un producto desde que se piensa", "Que el envase sea verde", "Vender más unidades", "Fabricar más lejos"]
+  e: "Muchas decisiones que afectan al planeta se toman antes de fabricar."
+  ref: "03-3-las-thd-y-la-economia-sostenible#"
+parejas:
+- ["IoT", "Objetos con sensores conectados"]
+- ["JIT", "Fabricar solo lo que hace falta"]
+- ["Fotónica", "Usa la luz para transmitir o medir"]
+- ["Nanotecnología", "Trabaja a escala de átomos y moléculas"]
+- ["Economía circular", "Reutilizar en lugar de tirar"]
+- ["Impresión 3D", "Crear piezas capa a capa"]
+caza:
+  titulo: "Propuesta sostenible de una marca de ropa, con tres errores"
+  lineas:
+  - ["1. Diseñar prendas que se puedan reparar."]
+  - ["2. Pegar la etiqueta «eco» sin cambiar la fabricación.", "Eso es ecoblanqueo: aparentar lo que no se hace."]
+  - ["3. Fabricar bajo pedido para no acumular ropa sin vender."]
+  - ["4. Añadir un código QR con el origen del tejido."]
+  - ["5. Llamar economía circular a vender el doble de barato.", "La circular alarga la vida de los materiales. Vender más barato suele gastar más."]
+  - ["6. Recoger prendas usadas y reciclar la fibra."]
+  - ["7. Poner un sensor en cada camiseta, porque IoT siempre es más ecológico.", "Cada sensor gasta recursos y acaba siendo residuo. Hay que justificarlo."]

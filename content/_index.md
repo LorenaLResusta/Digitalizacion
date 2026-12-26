@@ -33,6 +33,12 @@ El alumnado analizará cuándo, cómo y por qué incorporar tecnologías digital
 
 Además, el [Proyecto Moda Urbana LARA]({{% relref "/proyecto-lara" %}}) reúne los retos prácticos que acompañan a las unidades, y la [Guía didáctica]({{% relref "/guia-didactica" %}}) recoge metodología, evaluación y recursos.
 
+## Tu progreso
+
+Cada unidad tiene un **juego** con tres retos: quiz, parejas y caza de errores. Complétalos para ganar su medalla y subir de nivel. Las marcas se guardan solo en este navegador.
+
+{{< progreso >}}
+
 ## Otros módulos
 
 Este módulo forma parte del [Portal de apuntes de FP](https://lorenalresusta.github.io/FP/), donde están todas las asignaturas organizadas por ciclo y una [relación de conceptos](https://lorenalresusta.github.io/FP/conceptos.html) que se trabajan en varias de ellas.
