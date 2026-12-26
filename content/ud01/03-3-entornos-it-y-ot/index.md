@@ -70,3 +70,6 @@ La integración IT/OT alinea datos y control operativo con sistemas corporativos
 ## Ejemplo de integración IT/OT
 
 La conexión de sensores industriales (OT) con sistemas de {{< g "analytics" "análisis de datos" >}} (IT) permite monitorizar el estado de la maquinaria y anticipar posibles fallos, facilitando el mantenimiento predictivo.
+
+> [!warning]
+> **Error típico:** tratar una máquina como si fuera un ordenador de oficina. Reiniciar un PC para actualizarlo no pasa nada. Reiniciar el control de un horno puede parar la planta o provocar un accidente.

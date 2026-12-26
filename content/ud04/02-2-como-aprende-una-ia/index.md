@@ -56,6 +56,9 @@ Finalmente, la elección del modelo depende de datos y restricciones: con pocos 
 | Regresión       | RandomForest    | MAE / RMSE        |
 | Clustering      | K‑means         | Silhouette        |
 
+> [!tip]
+> **Piensa en un examen.** Memorizar las preguntas del año pasado da un diez en ese examen y un suspenso en el siguiente. A los modelos les pasa lo mismo: se llama sobreajuste.
+
 ### Tabla comparativa: algoritmos ML comunes
 
 | Algoritmo | Ventaja principal | Uso típico |

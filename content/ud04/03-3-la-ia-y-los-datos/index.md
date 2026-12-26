@@ -12,6 +12,9 @@ Nota: Lectura de ampliación (esta sección se ha desplazado al final para lectu
 - Producción (MLOps mínimo): versionado (DVC/git), tracking (MLflow/W&B), flujos reproducibles (Airflow/Kubeflow) y tests que bloqueen despliegues.  
 - Acción inmediata: implementar un flujo de entrenamiento reproducible + pruebas de calidad de dato en ingestión.
 
+> [!warning]
+> **No pegues datos personales en un asistente de IA.** Ni nombres, ni notas, ni historiales. Puede que se guarden fuera de tu control. Cambia los datos reales por otros inventados.
+
 ---
 
 La relación entre la **IA** y los **datos** es íntima: los datos son la materia prima que define lo que un sistema puede aprender y cómo se comportará en el mundo real. Esta sección desarrolla cinco subpuntos (3.1–3.5) sobre por qué los datos importan, cómo gestionarlos en flujos a escala, la calidad en contextos {{< g "bigdata" "Big Data" >}}, y las implicaciones de privacidad, seguridad y ética.

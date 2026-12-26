@@ -113,3 +113,6 @@ Finalmente, el ciclo se cierra con la responsabilidad corporativa. Gestionar el 
 - **Archivado o destrucción segura:** Cuando el dato pierde su utilidad inmediata pero debe conservarse por ley, se mueve a un almacenamiento "frío" y barato. Si ya no es necesario, se procede a su borrado seguro para reducir costes y riesgos legales.
 
 <a id="ciencia-datos"></a>
+
+> [!tip]
+> **Reserva tiempo para limpiar.** En la mayoría de los proyectos se tarda más en preparar los datos que en analizarlos. Si tu plan dedica un día a cada cosa, el plan está mal.

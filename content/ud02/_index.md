@@ -22,6 +22,9 @@ weight = 2
 - Análisis de casos reales.
 - Actividad autoevaluable e informe de aplicación.
 
+> [!tip]
+> **Ponte a prueba.** Cuando termines la unidad, intenta ganar la medalla en el [juego]({{% relref "/ud02/ud02-juego" %}}): quiz, parejas y caza de errores.
+
 ## Apartados de la unidad
 
 {{% pages display="tree" %}}

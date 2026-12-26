@@ -1,0 +1,47 @@
+quiz:
+- q: "Un termómetro marca 38,5. ¿Cuándo pasa a ser información?"
+  o: ["Al saber que es la temperatura de una paciente a las ocho", "Al escribirlo en papel", "Al copiarlo dos veces", "Al redondearlo"]
+  e: "El contexto da sentido al dato."
+  ref: "01-1-introduccion-al-big-data#"
+- q: "Datos de sensores que llegan sin parar, cada segundo. ¿Qué «V» describe eso?"
+  o: ["Velocidad", "Volumen", "Variedad", "Veracidad"]
+  e: "Volumen es la cantidad, variedad son los tipos y veracidad es la fiabilidad."
+  ref: "01-1-introduccion-al-big-data#"
+- q: "En una encuesta hay edades de 250 años. ¿En qué fase se corrige?"
+  o: ["En la preparación y limpieza", "En la visualización", "En el archivado", "No se corrige"]
+  e: "Si entran datos malos, salen conclusiones malas."
+  ref: "02-2-ciclo-de-vida-del-dato#"
+- q: "¿Quién construye las tuberías por las que llegan los datos?"
+  o: ["La ingeniería de datos", "La atención al cliente", "El diseño gráfico", "La asesoría legal"]
+  e: "La ciencia de datos los usa para crear modelos y la analítica, para responder preguntas."
+  ref: "03-3-ciencia-de-datos-data-science#"
+- q: "Un panel muestra las ventas del mes pasado. ¿Qué nivel de análisis es?"
+  o: ["Descriptivo", "Predictivo", "Prescriptivo", "Cognitivo"]
+  e: "Cuenta qué ha pasado."
+  ref: "04-4-analisis-de-datos-data-analytics#"
+- q: "¿Qué guarda un data lake?"
+  o: ["Datos en bruto de cualquier tipo", "Solo tablas ya ordenadas", "Solo copias de seguridad", "Solo correos"]
+  e: "El data warehouse guarda datos ya limpios y con estructura."
+  ref: "05-5-almacenamiento-de-big-data-en-la-nube#"
+- q: "Para un gráfico que compara ventas de ocho tiendas, ¿qué eliges?"
+  o: ["Barras ordenadas", "Un gráfico circular en 3D", "Una nube de palabras", "Una tabla de 5.000 filas"]
+  e: "Comparar longitudes es fácil. Comparar ángulos, no."
+  ref: "04-4-analisis-de-datos-data-analytics#"
+parejas:
+- ["Ingesta", "Recoger los datos"]
+- ["ETL", "Extraer, transformar y cargar"]
+- ["Data warehouse", "Datos limpios y estructurados"]
+- ["Lakehouse", "Une lago y almacén"]
+- ["Spark", "Procesa datos en muchas máquinas"]
+- ["Power BI", "Crea paneles visuales"]
+caza:
+  titulo: "Informe de datos de un gimnasio, con tres errores"
+  lineas:
+  - ["1. Pregunta: ¿por qué se da de baja la gente en marzo?"]
+  - ["2. Fuentes: altas, bajas y accesos al torno."]
+  - ["3. Se borran las filas repetidas y se corrigen fechas."]
+  - ["4. Se rellenan las edades que faltan con 0.", "Un 0 baja la media y engaña. Se deja vacío o se trata aparte."]
+  - ["5. En marzo hay más bajas y más lluvia, así que la lluvia es la causa.", "Que pasen a la vez no demuestra que una cause la otra."]
+  - ["6. Gráfico de líneas con las bajas por mes."]
+  - ["7. Se guardan los accesos con nombre para siempre, por si acaso.", "Los datos personales se borran o se anonimizan cuando dejan de hacer falta."]
+  - ["8. Propuesta: oferta en febrero y medir el resultado."]

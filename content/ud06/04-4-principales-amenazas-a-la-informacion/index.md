@@ -133,6 +133,9 @@ Conceptos clave: **virus**, **ransomware**, **spyware**, **troyanos**, **gusanos
 
 Caso real: una administración pública contuvo un brote de malware gracias a listas blancas de ejecución y segmentación de red, limitando la propagación.
 
+> [!tip]
+> **La regla de los diez segundos.** Prisa, premio o miedo: si un mensaje te provoca una de las tres cosas, para diez segundos y entra en la web escribiendo tú la dirección.
+
 ### Tabla comparativa — Sección 4
 
 | Amenaza | Vector típico | Señales de alerta | Impacto probable | Medidas de mitigación |

@@ -82,6 +82,9 @@ Evaluar el **ROI** requiere analizar tanto **beneficios tangibles** (ahorro en *
 
 **Resumen:** **ROI** en nube mide ahorros tangibles e intangibles, como en **Netflix** (200% anual) y **Dropbox** (9 meses recuperación), optimizando **escalabilidad** para crecimiento sostenible.
 
+> [!warning]
+> **Error típico:** comparar solo el precio del servidor con la cuota de la nube. Faltan la luz, el mantenimiento y las horas de tu equipo por un lado, y el tráfico y lo que se queda encendido por el otro.
+
 ---
 
 {{< practicaen "ud03/10-guia-de-entrega-ud03" >}}

@@ -60,3 +60,6 @@ Sin embargo, la evolución de las THD ha hecho que cambie el paradigma y que la 
 ![](industria-5-0-historia.png)
 
 <a id="las-thd-en-el-desarrollo-de-productos-y-servicios"></a>
+
+> [!tip]
+> **Empieza por el problema.** Completa la frase «necesitamos… porque…» antes de elegir una tecnología. Si solo te sale «necesitamos IA», todavía no tienes un problema.

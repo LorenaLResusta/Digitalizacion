@@ -1,0 +1,47 @@
+quiz:
+- q: "Un programa que solo sabe jugar al ajedrez, ¿qué tipo de IA es?"
+  o: ["IA débil", "IA fuerte", "IA general", "No es IA"]
+  e: "Toda la IA que se usa hoy está pensada para tareas concretas."
+  ref: "01-1-inteligencia-artificial-ia#"
+- q: "Enseñas a un modelo con miles de correos marcados como «spam» o «no spam». ¿Qué aprendizaje es?"
+  o: ["Supervisado", "No supervisado", "Por refuerzo", "Ninguno"]
+  e: "Hay una respuesta correcta para cada ejemplo."
+  ref: "02-2-como-aprende-una-ia#"
+- q: "Quieres agrupar clientes parecidos sin saber de antemano los grupos. ¿Qué usas?"
+  o: ["Aprendizaje no supervisado", "Aprendizaje supervisado", "Una hoja impresa", "Un cortafuegos"]
+  e: "El modelo busca los grupos por su cuenta."
+  ref: "02-2-como-aprende-una-ia#"
+- q: "Un modelo acierta el 99 % con los datos de entrenamiento y el 60 % con datos nuevos. ¿Qué le pasa?"
+  o: ["Sobreajuste: ha memorizado", "Está perfecto", "Le falta memoria RAM", "Tiene demasiados datos nuevos"]
+  e: "Por eso se reserva una parte de los datos solo para probar."
+  ref: "02-2-como-aprende-una-ia#"
+- q: "Un sistema de selección descarta más a mujeres porque aprendió de contratos antiguos. ¿Qué es?"
+  o: ["Un sesgo heredado de los datos", "Un virus", "Un fallo de Internet", "Una mejora"]
+  e: "La IA repite los patrones de sus datos, también los injustos."
+  ref: "03-3-la-ia-y-los-datos#"
+- q: "¿Qué tipo de análisis responde a «qué deberíamos hacer»?"
+  o: ["Prescriptivo", "Descriptivo", "Predictivo", "Histórico"]
+  e: "El descriptivo dice qué pasó y el predictivo, qué puede pasar."
+  ref: "04-4-relacion-de-la-ia-con-los-sectores#"
+- q: "Un asistente te da una cita de un libro que no existe. ¿Qué haces?"
+  o: ["Comprobar las fuentes antes de usarla", "Copiarla, suena bien", "Pedirle que lo jure", "Citar al asistente como autor"]
+  e: "Un modelo de lenguaje puede inventar datos con total seguridad."
+  ref: "01-1-inteligencia-artificial-ia#"
+parejas:
+- ["Etiqueta", "Respuesta correcta de un ejemplo"]
+- ["Red neuronal", "Capas de cálculos conectados"]
+- ["XAI", "IA que explica sus decisiones"]
+- ["Entrenamiento", "Ajustar el modelo con ejemplos"]
+- ["RPA", "Automatiza tareas repetitivas de oficina"]
+- ["Prueba de Turing", "¿Puede una máquina pasar por humana?"]
+caza:
+  titulo: "Proyecto de IA para predecir abandonos, con tres errores"
+  lineas:
+  - ["Objetivo: avisar a tiempo a tutoría"]
+  - ["1. Recoger asistencia y notas de los últimos cursos."]
+  - ["2. Añadir también religión y enfermedades, por si ayudan.", "Son datos especialmente protegidos. Solo se usa lo necesario y con base legal."]
+  - ["3. Limpiar duplicados y huecos."]
+  - ["4. Probar el modelo con los mismos datos del entrenamiento.", "Así solo mides la memoria. Se prueba con datos que no ha visto."]
+  - ["5. Comparar los fallos entre grupos para detectar sesgos."]
+  - ["6. Que el sistema expulse automáticamente a quien tenga riesgo alto.", "Una decisión así la toma una persona. El modelo solo avisa."]
+  - ["7. Revisar el modelo cada curso."]

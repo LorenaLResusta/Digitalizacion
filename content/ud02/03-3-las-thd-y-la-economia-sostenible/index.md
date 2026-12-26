@@ -125,3 +125,6 @@ Este enfoque convierte el final de vida en una fuente de materiales secundarios 
 [^1]: Greenwashing: práctica de marketing que da una imagen falsa de responsabilidad ambiental.
 
 <a id="mercados-generados-por-las-thd"></a>
+
+> [!warning]
+> **Cuidado con el ecoblanqueo.** Una web verde y una hoja en el logotipo no son sostenibilidad. Pide un dato que se pueda medir: energía, agua, residuos o años de uso.

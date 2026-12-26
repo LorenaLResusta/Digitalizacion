@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Cuál de estos objetivos es mejor?"
+  o: ["Reducir las esperas de 15 a 5 minutos antes de junio", "Mejorar la atención", "Instalar una aplicación", "Ser más digitales"]
+  e: "Dice qué, cuánto y cuándo. Instalar algo es una tarea, no un logro."
+  ref: "02-2-los-objetivos-del-proyecto#"
+- q: "En OKR, ¿qué es un resultado clave?"
+  o: ["Una medida que demuestra que avanzas hacia el objetivo", "Una lista de tareas", "El jefe del proyecto", "El presupuesto"]
+  e: "Tiene que llevar un número."
+  ref: "03-3-metodologia-okr#"
+- q: "¿Qué bloque del Canvas explica por qué te eligen los clientes?"
+  o: ["Propuesta de valor", "Socios clave", "Estructura de costes", "Canales"]
+  e: "Es el centro del lienzo."
+  ref: "05-5-modelo-canvas#"
+- q: "No sabes si gustará tu idea. ¿Qué propone lean startup?"
+  o: ["Probar pronto una versión mínima y aprender", "Construirlo todo y luego preguntar", "Copiar a la competencia", "Esperar un año"]
+  e: "Construir, medir y aprender, en vueltas cortas."
+  ref: "06-6-gestion-de-proyectos#"
+- q: "Un riesgo es poco probable, pero pararía la empresa. ¿Qué haces?"
+  o: ["Preparar un plan por si ocurre", "Olvidarlo", "Tratarlo igual que uno leve", "Cancelar siempre el proyecto"]
+  e: "Se valora la probabilidad y también el impacto."
+  ref: "07-7-identificacion-de-obstaculos#"
+- q: "En una matriz RACI, ¿cuántas personas tienen la A de cada tarea?"
+  o: ["Una", "Todas", "Ninguna", "Al menos tres"]
+  e: "Si responden varias, al final no responde nadie."
+  ref: "08-8-asignacion-de-responsabilidades#"
+- q: "La aplicación nueva funciona, pero el equipo sigue con su hoja de cálculo. ¿Qué ha faltado?"
+  o: ["Gestión del cambio", "Más pantallas", "Otro proveedor", "Un servidor mayor"]
+  e: "Hay que explicar el porqué, formar y acompañar."
+  ref: "09-9-gestion-del-cambio#"
+parejas:
+- ["OKR", "Un objetivo y cómo se mide"]
+- ["Canvas", "Modelo de negocio en una hoja"]
+- ["R de RACI", "Quien hace la tarea"]
+- ["A de RACI", "Quien responde del resultado"]
+- ["MVP", "Producto mínimo para aprender"]
+- ["Sprint", "Vuelta corta de trabajo en Scrum"]
+caza:
+  titulo: "Proyecto de citas en línea para un centro de salud, con tres errores"
+  lineas:
+  - ["Objetivo: que pedir cita sea fácil para todo el mundo"]
+  - ["RC1: que el 60 % de las citas se pidan en línea en junio"]
+  - ["RC2: hacer una reunión cada lunes", "Es una tarea. Un resultado clave mide un efecto, como el tiempo de espera."]
+  - ["Riesgo: hay pacientes que no usan Internet. Se mantiene el teléfono."]
+  - ["Responsable final: todo el equipo", "La A de RACI es de una sola persona."]
+  - ["Primera versión: solo citas de enfermería, para probar."]
+  - ["Formación: un correo el día del cambio", "Llega tarde y no enseña nada. Hay que formar antes y acompañar después."]
+  - ["Seguimiento: revisar los datos cada dos semanas."]

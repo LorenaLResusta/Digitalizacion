@@ -1,0 +1,47 @@
+quiz:
+- q: "¿Qué característica de la nube permite usar 50 servidores un día y 2 al siguiente?"
+  o: ["La elasticidad", "La latencia", "La privacidad", "La copia de seguridad"]
+  e: "Se paga solo lo que se usa."
+  ref: "01-1-computacion-en-la-nube#"
+- q: "Un hospital guarda los historiales en su centro y usa la nube para la web. ¿Qué modelo es?"
+  o: ["Nube híbrida", "Nube pública", "Nube comunitaria", "Edge computing"]
+  e: "Combina infraestructura propia y pública."
+  ref: "02-2-modelos-de-nube#"
+- q: "Usas el correo desde el navegador y no administras nada. ¿Qué modelo de servicio es?"
+  o: ["SaaS", "IaaS", "PaaS", "FaaS"]
+  e: "En IaaS administrarías tú el sistema operativo."
+  ref: "03-3-servicios-en-la-nube#"
+- q: "Un equipo quiere subir su código sin ocuparse de servidores. ¿Qué elige?"
+  o: ["PaaS", "IaaS", "Una nube privada", "Un portátil más potente"]
+  e: "El proveedor pone el sistema, el entorno y el escalado."
+  ref: "03-3-servicios-en-la-nube#"
+- q: "Un coche autónomo debe frenar en milisegundos. ¿Dónde se decide?"
+  o: ["En el propio coche (edge)", "En la nube", "En una oficina", "En el móvil del conductor"]
+  e: "No puede esperar la ida y vuelta por Internet."
+  ref: "05-5-edge-computing#"
+- q: "¿Qué orden va del sensor hacia fuera?"
+  o: ["Mist, edge o fog, nube", "Nube, fog, mist", "Fog, nube, mist", "Edge, nube, mist"]
+  e: "Cuanto más cerca del sensor, menos retraso y menos potencia."
+  ref: "06-6-fog-computing-y-mist-computing#"
+- q: "La factura de la nube se ha triplicado sin más clientes. ¿Qué miras primero?"
+  o: ["Recursos encendidos que nadie usa", "El logotipo del proveedor", "La velocidad de la oficina", "El número de correos"]
+  e: "La nube no es barata por sí sola: hay que apagar lo que no se usa y poner alertas de gasto."
+  ref: "08-8-uso-de-nube-y-la-rentabilidad-de-la#"
+parejas:
+- ["IaaS", "Alquilas máquinas y redes"]
+- ["PaaS", "Alquilas la plataforma para tu código"]
+- ["SaaS", "Alquilas el programa terminado"]
+- ["FaaS", "Pagas por cada ejecución de una función"]
+- ["Latencia", "Lo que tarda en llegar la respuesta"]
+- ["ROI", "Beneficio obtenido por lo invertido"]
+caza:
+  titulo: "Plan de paso a la nube, con tres errores"
+  lineas:
+  - ["Academia con 200 estudiantes"]
+  - ["1. Correo y documentos en un servicio SaaS."]
+  - ["2. No preguntar dónde se guardan los datos, eso es cosa del proveedor.", "La academia es responsable de los datos personales. Tiene que saberlo y firmar un contrato de encargo."]
+  - ["3. Segundo factor en todas las cuentas."]
+  - ["4. Servidor de exámenes encendido todo el año, aunque se usa en junio.", "Se paga lo encendido. Se enciende solo cuando hace falta."]
+  - ["5. Alerta si el gasto pasa de 100 euros al mes."]
+  - ["6. Sin copias propias, porque en la nube nada se pierde.", "Un borrado por error o una cuenta robada también afectan a la nube."]
+  - ["7. Plan para poder cambiar de proveedor."]

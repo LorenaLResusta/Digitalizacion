@@ -18,3 +18,6 @@ En la actualidad, estas disciplinas no operan en el vacío, sino que convergen p
 Para que los hallazgos matemáticos sean útiles, deben traducirse a un lenguaje visual comprensible para los humanos. La **visualización de datos** convierte números abstractos en **cuadros de mando** (*dashboards*) intuitivos, permitiendo a los directivos monitorizar métricas y alertas en tiempo real. Para ejecutar todo este flujo, el mercado ofrece un amplio espectro de herramientas: desde soluciones **visuales** (*low-code*) como Power BI, Tableau o KNIME, accesibles para perfiles de negocio, hasta entornos de **programación pura** en Python o R para análisis estadístico profundo, llegando a plataformas de **procesamiento distribuido** como Apache Spark cuando el volumen de datos es inmanejable para un servidor convencional.
 
 <a id="almacenamiento-big-data-nube"></a>
+
+> [!warning]
+> **Error típico:** confundir coincidencia con causa. En verano suben los helados y los ahogamientos. Los helados no ahogan a nadie: la causa de las dos cosas es el calor.

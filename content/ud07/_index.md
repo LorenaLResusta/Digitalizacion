@@ -19,6 +19,9 @@ Esta unidad integra los conocimientos del módulo y responde directamente al RA6
 
 En esta unidad convertimos la “transformación digital” en un proyecto aterrizado: definimos objetivos medibles, justificamos valor, planificamos, gestionamos riesgos y cuidamos la adopción. La idea clave es simple: si la herramienta no cambia el día a día (y no se usa), no hay transformación.
 
+> [!tip]
+> **Ponte a prueba.** Cuando termines la unidad, intenta ganar la medalla en el [juego]({{% relref "/ud07/ud07-juego" %}}): quiz, parejas y caza de errores.
+
 ## Apartados de la unidad
 
 {{% pages display="tree" %}}

@@ -30,6 +30,9 @@ flowchart TD
 5. **Métricas de adopción**: uso activo, tareas completadas, incidencias.
 6. **Refuerzo**: reconocer avances, ajustar procesos.
 
+> [!warning]
+> **Error típico:** anunciar el cambio cuando ya está decidido. Pregunta antes a quien hace ese trabajo cada día: sabe dónde va a fallar y, si participa, lo defenderá.
+
 ### Tabla comparativa — indicadores de adopción
 
 | Indicador | Qué mide | Ejemplo |
