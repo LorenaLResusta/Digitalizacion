@@ -1,6 +1,8 @@
 {{- partial "fp/barra.html" . -}}
 {{- partial "fp/ruta.html" . -}}
+{{- partial "fp/avance.html" (dict "page" . "sitio" "antes") -}}
 {{ .Content }}
+{{- partial "fp/avance.html" (dict "page" . "sitio" "despues") -}}
 {{- partial "fp/curiosidades.html" . -}}
 {{- partial "fp/conecta.html" . -}}
 {{- if not (.Param "disableNextPrev") -}}
