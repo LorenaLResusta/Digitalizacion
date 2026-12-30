@@ -32,6 +32,8 @@ La matriz **RACI** define responsabilidades por actividad:
 - **C — Consulted (Consultado)**: aporta información.
 - **I — Informed (Informado)**: se mantiene al tanto.
 
+{{< ilustra id="ud07-raci" alt="Qué significa cada letra de RACI: R, quien hace la tarea; A, quien responde del resultado, solo una persona; C, a quien se pregunta antes; I, a quien se informa después." pie="Por cada tarea, una sola A." >}}
+
 ### Ejemplo de matriz RACI (simplificado)
 
 | Actividad | Dirección | TI | Negocio | Legal/DPD | Usuarios clave |

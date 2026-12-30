@@ -36,4 +36,6 @@ Las “5 V” describen la complejidad y el potencial de un escenario de Big Dat
 4. **Veracidad:** fiabilidad y veracidad de los datos. Datos de calidad ("basura") llevan a decisiones erróneas; por eso la limpieza es crítica antes del análisis.
 5. **Valor:** objetivo final: transformar datos en decisiones y mejoras medibles para la organización.
 
+{{< ilustra id="ud05-cinco-v" alt="Las cinco uves del Big Data. Volumen: cuántos datos. Velocidad: con qué rapidez llegan. Variedad: de cuántos tipos. Veracidad: si son fiables. Valor: para qué sirven." pie="Una pregunta por cada V." >}}
+
 <a id="ciclo-vida-dato"></a>

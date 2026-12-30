@@ -12,6 +12,8 @@ Históricamente ha predominado la economía lineal (extraer–producir–usar–
 - Economía del desempeño (pagar por función en lugar de propiedad) 
 - Economía colaborativa (compartición de activos infrautilizados)
 
+{{< ilustra id="ud02-economia-circular" alt="Economía lineal: extraer, fabricar, usar y tirar. Economía circular: fabricar, usar, reparar y reciclar, y lo reciclado vuelve a la fábrica." pie="La lineal acaba en la basura; la circular vuelve a empezar." >}}
+
 ![](economia-circular-1.png)
 
 ## 3.2 Modelos de negocio sostenible

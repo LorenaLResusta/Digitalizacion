@@ -32,6 +32,8 @@ flowchart TD
 
 Una **matriz de riesgos** ayuda a ordenar qué riesgos son críticos.
 
+{{< ilustra id="riesgo" alt="Matriz de riesgo. En horizontal, el impacto; en vertical, la probabilidad. Abajo a la izquierda el riesgo es bajo, en verde; arriba a la derecha es alto, en rojo." pie="Cuanto más arriba y a la derecha, antes hay que actuar." >}}
+
 1. Listar riesgos.
 2. Estimar **probabilidad** e **impacto**.
 3. Definir **respuesta**: evitar, mitigar, transferir, aceptar.

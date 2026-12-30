@@ -84,6 +84,8 @@ En síntesis, Big Data y la analítica son la capa decisoria de las THD: integra
 
 Blockchain se consolida como infraestructura para transacciones confiables y datos verificables. En el contexto empresarial, tres ámbitos concentran valor inmediato: finanzas descentralizadas, trazabilidad de la cadena de suministro y contratos inteligentes.
 
+{{< ilustra id="ud02-blockchain" alt="Tres bloques enlazados. Cada uno guarda sus datos, su huella y la huella del anterior. Si se cambia un dato del bloque 1, cambia su huella y ya no coincide con la que guarda el bloque 2." pie="Cada bloque guarda la huella del anterior: cambiar uno rompe la cadena." >}}
+
 - Finanzas descentralizadas
     - Pagos y liquidaciones casi en tiempo real mediante stablecoins y redes de baja comisión.
     - Préstamos, liquidez y factoring tokenizado con colateral programable y visibilidad del riesgo.
