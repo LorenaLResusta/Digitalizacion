@@ -97,6 +97,8 @@ Conceptos clave: **backup diferencial**, **equilibrio espacio/tiempo**, **restau
 
 Caso real: una startup combinó copia completa semanal con diferenciales diarios para equilibrar almacenamiento y rapidez de recuperación.
 
+{{< ilustra id="tipos-copia" alt="Copia completa el domingo y copias de lunes a miércoles. Incremental: cada día guarda solo lo cambiado desde la copia anterior. Diferencial: cada día guarda todo lo cambiado desde la completa, y crece. Para restaurar el miércoles hacen falta cuatro copias en el primer caso y dos en el segundo." pie="Incremental ahorra espacio cada día; diferencial ahorra pasos el día que hay que restaurar." >}}
+
 ### Estrategia 3-2-1
 
 _Estrategia 3-2-1: 3 copias, 2 soportes, 1 externa/inmutable._

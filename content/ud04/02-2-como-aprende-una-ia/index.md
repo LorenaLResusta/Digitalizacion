@@ -39,6 +39,8 @@ Ejemplo  (clasificar spam)
 
 El **aprendizaje automático (ML)** se centra en construir modelos estadísticos a partir de datos para tareas como **clasificación**, **regresión** y **clustering**. Los paradigmas principales son **supervisado** (datos etiquetados), **no supervisado** (sin etiquetas), **semi‑supervisado** y **aprendizaje por refuerzo**. Un proyecto ML típico incluye **recolección & limpieza de datos**, ingeniería de features (características), selección de modelos, evaluación, despliegue y monitorización.
 
+{{< ilustra id="ud04-aprender" alt="Programación clásica: una persona escribe las reglas, entran datos y salen respuestas. Aprendizaje automático: entran datos con sus respuestas y la máquina obtiene las reglas, que forman el modelo." pie="Cambia lo que se pone y lo que se obtiene: en el aprendizaje automático, las reglas son el resultado." >}}
+
 Recursos didácticos: la documentación de [Scikit‑learn](https://scikit-learn.org/stable/tutorial/index.html) y el curso de Andrew Ng en Coursera ([Machine Learning](https://www.coursera.org/learn/machine-learning)) son referencias útiles.
 
 Finalmente, la elección del modelo depende de datos y restricciones: con pocos datos tabulares, modelos como Random Forest o XGBoost suelen superar redes profundas, mientras que en imágenes y texto el **transfer learning** y redes profundas dominan. [Hugging Face](https://huggingface.co) y [Fast.ai](https://www.fast.ai) proporcionan recursos prácticos para aplicar estos enfoques.
@@ -104,6 +106,8 @@ pasos:
 ## 2.2 Aprendizaje profundo (deep learning) — redes neuronales y ejemplos prácticos
 
 El **aprendizaje profundo (DL)** emplea redes neuronales con muchas capas para aprender representaciones jerárquicas directamente desde datos crudos, como imágenes, audio o texto. Arquitecturas comunes incluyen **CNNs** para visión, **RNN/LSTM** para secuencias, y **Transformers** para procesamiento de lenguaje natural. El diseño arquitectónico, la elección del optimizador (SGD, Adam) y técnicas de regularización (dropout, weight decay) son determinantes para la convergencia y la generalización.
+
+{{< ilustra id="ud04-red-neuronal" alt="Red neuronal con una capa de entrada de tres neuronas, dos capas ocultas de cuatro y una de salida con dos: gato y perro. Cada conexión tiene un peso que se ajusta durante el entrenamiento." pie="Cada línea es un peso. Aprender es ajustar esas líneas hasta que la salida acierte." >}}
 
 DL suele requerir grandes cantidades de datos y **capacidad de cómputo** (GPUs/TPUs). Cuando los datos son limitados, es efectivo usar **transfer learning**: partir de un modelo preentrenado (p. ej. ResNet, BERT) y afinarlo en el dominio específico.
 

@@ -50,6 +50,8 @@ Caso real: tras implementar MFA y un gestor corporativo, una empresa redujo en 9
 
 ## 5.3. Autenticación multifactor (MFA)
 
+{{< ilustra id="factores" alt="Tres factores de autenticación: algo que sabes, una contraseña; algo que tienes, el móvil; algo que eres, la huella. La doble verificación usa dos de grupos distintos; dos contraseñas siguen siendo un solo factor." pie="Doble factor es usar dos columnas distintas, no dos cosas de la misma." >}}
+
 ### Factores de autenticación
 
 ```mermaid

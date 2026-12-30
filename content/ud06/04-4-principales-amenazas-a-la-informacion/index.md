@@ -82,6 +82,8 @@ Conceptos clave: **phishing**, **smishing**, **vishing**, **spear phishing**, **
 
 Caso real: una pyme evitó pérdidas cuando un empleado detectó un dominio falso (typosquatting) en un correo de “proveedor” y reportó el intento.
 
+{{< ilustra id="ud06-phishing" alt="Correo falso con las señales marcadas: 1, remitente con un dominio raro; 2, prisa y amenaza; 3, enlace que no lleva a la web del banco; 4, falta el nombre del cliente." pie="Cuatro señales para sospechar antes de pulsar." >}}
+
 ## 4.4. Malware
 
 ```mermaid

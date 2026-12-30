@@ -60,6 +60,8 @@ Elementos característicos:
 
 La integración IT/OT alinea datos y control operativo con sistemas corporativos, que tradicionalmente han estado aislados. La IT se centra en la gestión de datos y la analítica y la OT se enfoca en el control de procesos. La convergencia IT/OT permite:
 
+{{< ilustra id="ud01-it-ot" alt="En la planta, OT: sensores y máquinas producen datos. En la oficina, IT: servidores y programas de gestión. Al conectarlos, los datos de la máquina llegan a la oficina y las órdenes vuelven a la planta." pie="OT mueve máquinas, IT mueve información. Integrarlas es que hablen entre sí." >}}
+
 ## Beneficios de la integración IT/OT
 
 - Mayor visibilidad y control sobre los procesos productivos.

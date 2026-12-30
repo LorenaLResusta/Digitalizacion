@@ -139,6 +139,8 @@ Ventajas: **coste eficiente** para cargas **event-driven**, simplicidad operativ
 
 Comparar modelos de servicio no es solo enumerar ventajas; es entender qué problemas resuelve cada opción y cómo encajan en una estrategia operativa. En este primer párrafo presentamos una visión integradora: IaaS proporciona control y flexibilidad para cargas específicas, PaaS acelera desarrollo con plataformas gestionadas, SaaS externaliza funcionalidades completas, y FaaS permite arquitecturas basadas en eventos. La elección depende de factores como criticidad, necesidad de control, velocidad de entrega y coste operativo.
 
+{{< ilustra id="ud03-servicios-nube" alt="Qué parte gestiona cada uno. En tu propio servidor lo gestionas todo. En IaaS el proveedor pone la red, los servidores y la virtualización. En PaaS, además, el sistema y el entorno. En SaaS lo pone todo y tú solo lo usas." pie="En azul, lo que gestionas tú; en naranja, lo que gestiona el proveedor." >}}
+
 [Comparativa servicios 1 (enlace)](https://www.stackscale.com/es/blog/modelos-de-servicio-cloud/)
 
 Para decidir, conviene hacer ejercicios prácticos: mapear las cargas de trabajo a criterios (latencia, criticidad, coste, cumplimiento) y construir escenarios (MVP, producción, picos). En este segundo párrafo explicamos una metodología útil: priorizar cargas críticas en infraestructuras controladas, experimentar nuevas funciones en PaaS y manejar piezas event‑driven con FaaS. Además, incorporar FinOps desde el inicio ayuda a cuantificar costes y optimizar gasto en la nube.
